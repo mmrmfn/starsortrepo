@@ -3,98 +3,12 @@
   "generated": "2026-12-27",
   "total": 392,
   "categories": {
-    "Misc / Standalone": [
-      "0x4m4/hexstrike-ai",
-      "abue-ammar/tinycast",
-      "actions/runner-images",
-      "affaan-m/ECC",
-      "agent-substrate/substrate",
-      "akitaonrails/ai-memory",
-      "anthropics/financial-services",
-      "anthropics/knowledge-work-plugins",
-      "apache/airflow",
-      "armory3d/armory",
-      "asciimoo/nogon",
-      "backnotprop/plannotator",
-      "BitterSecurity/Decepticon",
-      "BraveOPotato/NoSignups",
-      "cactus-compute/cactus",
-      "cemu-project/vcpkg",
-      "cheaper-inference/OmniRoute",
-      "Comfy-Org/ComfyUI",
-      "docling-project/docling",
-      "dream-num/univer",
-      "e2e-inc/e2e",
-      "Effect-TS/effect",
-      "EpicGames/raddebugger",
-      "ever-co/gauzy",
-      "fastapi/fastapi",
-      "fastrepl/anarlog",
-      "fmtlib/fmt",
-      "getsentry/sentry",
-      "HKUDS/CLI-Anything",
-      "huggingface/transformers",
-      "is-a-dev/register",
-      "jihe520/MathModelAgent",
-      "JustVugg/colibri",
-      "kunchenguid/firstmate",
-      "Lakr233/vphone-cli",
-      "langbot-app/LangBot",
-      "llvm/llvm-project",
-      "longbridge/gpui-kit",
-      "lusor-ai/lusor",
-      "lyogavin/airllm",
-      "magnitudedev/magnitude",
-      "makecindy/cindy",
-      "meituan-longcat/LongCat-Video",
-      "MeshCentral-org/MeshCentral",
-      "meta/astryx",
-      "microsoft/BitNet",
-      "microsoft/vscode",
-      "mobile-next/mobile-mcp",
-      "modular/modular",
-      "mrdoob/three.js",
-      "mvt-project/mvt",
-      "nab138/iloader",
-      "NationalSecurityAgency/ghidra",
-      "nginx/nginx",
-      "NVIDIA/garak",
-      "odoo/odoo",
-      "Open-Dev-Society/OpenStock",
-      "openbao/openbao",
-      "openvinotoolkit/openvino",
-      "p-e-w/heretic",
-      "p1neappleXpress/OpenFlux",
-      "petergyang/no-ai-slop",
-      "phone-harness/phone-harness",
-      "pnpm/pnpm",
-      "pookjw/HermesEnabler",
-      "pydantic/monty",
-      "pytorch/pytorch",
-      "RibShark/OmniDrive",
-      "Robbyant/lingbot-map",
-      "spotify/portal-ai-plugins",
-      "storytold/artcraft",
-      "supabase/supabase",
-      "superdesigndev/treg",
-      "SWE-agent/mini-swe-agent",
-      "tangyudi/Ai-Learn",
-      "thesysdev/openui",
-      "toeverything/AFFiNE",
-      "tokio-rs/topcoat",
-      "Tracer-Cloud/opensre",
-      "trycua/cua",
-      "VectifyAI/PageIndex",
-      "vercel-labs/agent-browser",
-      "vorssaint/vorssaint-utils",
-      "we-promise/sure",
-      "xai-org/x-algorithm",
-      "yetone/magpie"
-    ],
     "Agent Skills": [
       "AgriciDaniel/claude-seo",
       "alibaba/open-code-review",
       "android/skills",
+      "anthropics/financial-services",
+      "anthropics/knowledge-work-plugins",
       "anthropics/skills",
       "aws/agent-toolkit-for-aws",
       "ayghri/i-have-adhd",
@@ -114,6 +28,7 @@
       "ibelick/ui-skills",
       "Imbad0202/academic-research-skills",
       "jakubkrehel/skills",
+      "jihe520/MathModelAgent",
       "jordan-gibbs/hyperresearch",
       "JuliusBrussee/caveman",
       "kajisho5/ffmpeg-skill",
@@ -134,8 +49,10 @@
       "paperclipai/paperclip",
       "pascalorg/editor",
       "pbakaus/impeccable",
+      "petergyang/no-ai-slop",
       "shanraisshan/claude-code-best-practice",
       "sickn33/agentic-awesome-skills",
+      "spotify/portal-ai-plugins",
       "tech-leads-club/agent-skills",
       "thedotmack/claude-mem",
       "tradermonty/claude-trading-skills",
@@ -145,29 +62,61 @@
       "zhaoxuya520/reverse-skill"
     ],
     "Developer Tools & CLI": [
+      "abue-ammar/tinycast",
       "ai-openshell/openshell",
       "Alishahryar1/free-claude-code",
       "anthropics/claude-code",
       "AprilNEA/OpenLogi",
       "atuinsh/atuin",
+      "cemu-project/vcpkg",
+      "e2e-inc/e2e",
+      "EpicGames/raddebugger",
       "google/benchmark",
       "google/perfetto",
       "grafana/pyroscope",
       "kalil0321/reverse-api-engineer",
       "kunchenguid/no-mistakes",
+      "llvm/llvm-project",
       "max-sixty/worktrunk",
+      "microsoft/vscode",
       "pablostanley/yoinks",
+      "pnpm/pnpm",
       "prettier/prettier",
       "raine/workmux",
       "Tencent/BrowserSkill",
+      "vorssaint/vorssaint-utils",
       "WerWolv/ImHex",
       "wezterm/wezterm",
       "wolfpld/tracy",
       "yorukot/superfile"
     ],
+    "AI Agent Infrastructure (Memory / Compute / Web Access)": [
+      "agent-substrate/substrate",
+      "akitaonrails/ai-memory",
+      "alibaba/page-agent",
+      "citrolabs/ego-lite",
+      "cloudflare/cloudflare-os",
+      "cloudflare/computer",
+      "cocoindex-io/cocoindex",
+      "hindsightai/hindsight",
+      "lusor-ai/lusor",
+      "milind-soni/OpenMausBot",
+      "mobile-next/mobile-mcp",
+      "n8n-io/nod",
+      "nashsu/llm_wiki",
+      "Panniantong/Agent-Reach",
+      "phone-harness/phone-harness",
+      "rivet-dev/agentos",
+      "superdesigndev/treg",
+      "TencentCloud/TencentDB-Agent-Memory",
+      "topoteretes/cognee",
+      "trycua/cua",
+      "volcengine/OpenViking"
+    ],
     "Learning, Courses & Awesome Lists": [
       "aishwaryanr/awesome-generative-ai-guide",
       "apache/ossie",
+      "BraveOPotato/NoSignups",
       "byoungd/up",
       "ByteByteGoHq/system-design-101",
       "chrislgarry/Apollo-11",
@@ -184,15 +133,18 @@
       "punkpeye/awesome-mcp-servers",
       "rohitg00/ai-engineering-from-scratch",
       "sohzm/cheating-daddy",
+      "tangyudi/Ai-Learn",
       "vinta/awesome-python"
     ],
     "Self-Hosted / Homelab / Dashboards": [
       "AlexxIT/go2rtc",
+      "asciimoo/nogon",
       "audiobookshelf/audiobookshelf",
       "averygan/reclip",
       "awesome-selfhosted/awesome-selfhosted",
       "coollabsio/coolify",
       "DuarteSantos8/openGym",
+      "ever-co/gauzy",
       "glanceapp/glance",
       "home-assistant/core",
       "IceWhaleTech/CasaOS",
@@ -200,15 +152,17 @@
       "julyx10/lap",
       "liketrek/TREK",
       "lissy93/dashy",
-      "milind-soni/OpenMausBot",
+      "MeshCentral-org/MeshCentral",
       "n8n-io/n8n",
-      "n8n-io/nod",
+      "odoo/odoo",
       "open-webui/open-webui",
       "windmill-labs/windmill",
       "zedeus/nitter"
     ],
     "Coding-Agent Tooling & Add-ons": [
+      "affaan-m/ECC",
       "alphaXiv/OpenResearch",
+      "backnotprop/plannotator",
       "browser-use/video-use",
       "ChromeDevTools/chrome-devtools-mcp",
       "cline/cline",
@@ -217,13 +171,49 @@
       "Gaurav-Gosain/tuios",
       "GoogleChrome/modern-web-guidance-src",
       "headroomlabs-ai/headroom",
+      "HKUDS/CLI-Anything",
       "jarrodwatts/claude-hud",
       "JCodesMore/ai-website-cloner-template",
       "JetBrains/go-modern-guidelines",
       "microsoft/copilot-sdk",
       "PurpleDoubleD/locally-uncensored",
+      "pydantic/monty",
       "raullenchai/Rapid-MLX",
       "vastsa/PI-Desktop"
+    ],
+    "Security, Pentest & OSINT": [
+      "0x4m4/hexstrike-ai",
+      "BitterSecurity/Decepticon",
+      "CloakHQ/CloakBrowser",
+      "HunxByts/GhostTrack",
+      "lissy93/web-check",
+      "logto-io/logto",
+      "Mebus/cupp",
+      "megadose/holehe",
+      "mvt-project/mvt",
+      "NationalSecurityAgency/ghidra",
+      "NVIDIA/garak",
+      "sherlock-project/sherlock",
+      "soxoj/maigret",
+      "techchipnet/CamPhish",
+      "usestrix/strix",
+      "vxunderground/MalwareSourceCode"
+    ],
+    "AI Agent Frameworks & Platforms": [
+      "agentscope-ai/agentscope",
+      "aiwaves-cn/agents",
+      "AstrBotDevs/AstrBot",
+      "danielmiessler/Fabric",
+      "FlowiseAI/Flowise",
+      "HKUDS/DeepTutor",
+      "langbot-app/LangBot",
+      "LibreChat-AI/LibreChat",
+      "makecindy/cindy",
+      "NousResearch/hermes-agent",
+      "strands-agents/harness-sdk",
+      "TencentCloud/Octop",
+      "THU-MAIC/OpenMAIC",
+      "ToolJet/ToolJet"
     ],
     "Coding Agents": [
       "1jehuang/jcode",
@@ -237,36 +227,25 @@
       "MoonshotAI/kimi-code",
       "openinterpreter/openinterpreter",
       "PrimeIntellect-ai/prime-agent",
+      "SWE-agent/mini-swe-agent",
       "Twigpine/openclaude",
       "Zoo-Code-Org/Zoo-Code"
     ],
-    "AI Agent Frameworks & Platforms": [
-      "agentscope-ai/agentscope",
-      "aiwaves-cn/agents",
-      "AstrBotDevs/AstrBot",
-      "danielmiessler/Fabric",
-      "FlowiseAI/Flowise",
-      "HKUDS/DeepTutor",
-      "LibreChat-AI/LibreChat",
-      "NousResearch/hermes-agent",
-      "strands-agents/harness-sdk",
-      "TencentCloud/Octop",
-      "THU-MAIC/OpenMAIC",
-      "ToolJet/ToolJet"
-    ],
-    "AI Agent Infrastructure (Memory / Compute / Web Access)": [
-      "alibaba/page-agent",
-      "citrolabs/ego-lite",
-      "cloudflare/cloudflare-os",
-      "cloudflare/computer",
-      "cocoindex-io/cocoindex",
-      "hindsightai/hindsight",
-      "nashsu/llm_wiki",
-      "Panniantong/Agent-Reach",
-      "rivet-dev/agentos",
-      "TencentCloud/TencentDB-Agent-Memory",
-      "topoteretes/cognee",
-      "volcengine/OpenViking"
+    "Web & App Frameworks": [
+      "bigskysoftware/htmx",
+      "DioxusLabs/dioxus",
+      "django/django",
+      "dream-num/univer",
+      "Effect-TS/effect",
+      "fastapi/fastapi",
+      "flutter/flutter",
+      "gofiber/fiber",
+      "mrdoob/three.js",
+      "oven-sh/bun",
+      "swc-project/swc",
+      "tauri-apps/tauri",
+      "tokio-rs/topcoat",
+      "vercel/next.js"
     ],
     "Hardware, Embedded & Robotics": [
       "adafruit/Adafruit_CAD_Parts",
@@ -276,26 +255,65 @@
       "MCUdude/MegaCoreX",
       "NVIDIA/warp",
       "pollen-robotics/microduck",
+      "RibShark/OmniDrive",
       "riscv-software-src/riscv-tests",
+      "Robbyant/lingbot-map",
       "ros-navigation/navigation2",
       "ruvnet/RuView",
       "simdjson/simdjson"
     ],
-    "Security, Pentest & OSINT": [
-      "CloakHQ/CloakBrowser",
-      "HunxByts/GhostTrack",
-      "lissy93/web-check",
-      "logto-io/logto",
-      "Mebus/cupp",
-      "megadose/holehe",
-      "sherlock-project/sherlock",
-      "soxoj/maigret",
-      "techchipnet/CamPhish",
-      "usestrix/strix",
-      "vxunderground/MalwareSourceCode"
+    "DevOps, Backend & Auth": [
+      "actions/runner-images",
+      "apache/airflow",
+      "coder/coder",
+      "firecrawl/firecrawl",
+      "getsentry/sentry",
+      "hashicorp/terraform",
+      "nginx/nginx",
+      "oblien/openship",
+      "openbao/openbao",
+      "pocketbase/pocketbase",
+      "supabase/supabase",
+      "Tracer-Cloud/opensre"
+    ],
+    "LLM Serving & Local Inference": [
+      "altic-dev/FluidVoice",
+      "cactus-compute/cactus",
+      "Crosstalk-Solutions/project-nomad",
+      "JustVugg/colibri",
+      "lemonade-sdk/lemonade",
+      "lyogavin/airllm",
+      "magnitudedev/magnitude",
+      "microsoft/BitNet",
+      "modular/modular",
+      "onyx-dot-app/onyx",
+      "openvinotoolkit/openvino",
+      "Osmantic/ODS"
+    ],
+    "AI Chat, Notebooks & Knowledge Apps": [
+      "ai-super-dev/AI-Chatbot",
+      "asgeirtj/system_prompts_leaks",
+      "different-ai/openwork",
+      "fastrepl/anarlog",
+      "lfnovo/open-notebook",
+      "macro-inc/macro",
+      "pingdotgg/t3code",
+      "refactoringhq/tolaria",
+      "Tencent/WeKnora",
+      "toeverything/AFFiNE"
+    ],
+    "UI Kits, Icons & Design Tools": [
+      "aseprite/aseprite",
+      "longbridge/gpui-kit",
+      "meta/astryx",
+      "microsoft/fluentui-system-icons",
+      "ocornut/imgui",
+      "penpot/penpot",
+      "tabler/tabler",
+      "uiverse-io/galaxy",
+      "wxWidgets/wxWidgets"
     ],
     "AI Voice & Speech": [
-      "altic-dev/FluidVoice",
       "cjpais/Handy",
       "debpalash/VoiceStudio",
       "Ebony-Vinyl/dsh-our-free-model",
@@ -305,37 +323,8 @@
       "moonshine-ai/moonshine",
       "OpenMontageInc/OpenMontage"
     ],
-    "Web & App Frameworks": [
-      "bigskysoftware/htmx",
-      "DioxusLabs/dioxus",
-      "django/django",
-      "flutter/flutter",
-      "gofiber/fiber",
-      "oven-sh/bun",
-      "swc-project/swc",
-      "tauri-apps/tauri",
-      "vercel/next.js"
-    ],
-    "AI Chat, Notebooks & Knowledge Apps": [
-      "ai-super-dev/AI-Chatbot",
-      "asgeirtj/system_prompts_leaks",
-      "different-ai/openwork",
-      "lfnovo/open-notebook",
-      "macro-inc/macro",
-      "pingdotgg/t3code",
-      "refactoringhq/tolaria",
-      "Tencent/WeKnora"
-    ],
-    "Emulators & Homebrew": [
-      "boykopovar/AnyPS5",
-      "cemu-project/Cemu",
-      "cemu-project/cemu_graphic_packs",
-      "cemu-project/WiiU-BenchmarkTool",
-      "InoriRus/Kyty",
-      "Rangi42/polishedcrystal",
-      "shadps4-emu/shadPS4"
-    ],
     "Games & Game Dev": [
+      "armory3d/armory",
       "horizon-rust/horizon",
       "jrouwe/JoltPhysics",
       "luanti-org/luanti",
@@ -351,31 +340,63 @@
       "karpathy/autoresearch",
       "MakazhanAlpamys/Soup",
       "meta-llama/llama3",
+      "p-e-w/heretic",
       "unslothai/unsloth"
     ],
-    "UI Kits, Icons & Design Tools": [
-      "aseprite/aseprite",
-      "microsoft/fluentui-system-icons",
-      "ocornut/imgui",
-      "penpot/penpot",
-      "tabler/tabler",
-      "uiverse-io/galaxy",
-      "wxWidgets/wxWidgets"
+    "Emulators & Homebrew": [
+      "boykopovar/AnyPS5",
+      "cemu-project/Cemu",
+      "cemu-project/cemu_graphic_packs",
+      "cemu-project/WiiU-BenchmarkTool",
+      "InoriRus/Kyty",
+      "Rangi42/polishedcrystal",
+      "shadps4-emu/shadPS4"
     ],
     "Systems Libraries": [
       "apple/swift-crypto",
       "ebitengine/purego",
+      "fmtlib/fmt",
       "gabime/spdlog",
       "google/flatbuffers",
       "grpc/grpc",
       "Kong/insomnia"
     ],
-    "DevOps, Backend & Auth": [
-      "coder/coder",
-      "firecrawl/firecrawl",
-      "hashicorp/terraform",
-      "oblien/openship",
-      "pocketbase/pocketbase"
+    "LLM Gateways & Routing": [
+      "BerriAI/litellm",
+      "cheaper-inference/OmniRoute",
+      "maximhq/bifrost",
+      "NVIDIA-NeMo/Switchyard",
+      "tashfeenahmed/freellmapi",
+      "yetone/magpie"
+    ],
+    "Trading & Finance (AI)": [
+      "nautechsystems/nautilus_trader",
+      "Open-Dev-Society/OpenStock",
+      "TauricResearch/TradingAgents",
+      "vnpy/vnpy",
+      "we-promise/sure",
+      "ZhuLinsen/daily_stock_analysis"
+    ],
+    "AI Video & Media": [
+      "bradautomates/claude-video",
+      "Comfy-Org/ComfyUI",
+      "meituan-longcat/LongCat-Video",
+      "nonggde/Ai-video-production",
+      "storytold/artcraft"
+    ],
+    "Browser Automation & Scraping": [
+      "D4Vinci/Scrapling",
+      "daijro/camoucat",
+      "lightpanda-io/browser",
+      "puppeteer/puppeteer",
+      "vercel-labs/agent-browser"
+    ],
+    "LLM / RAG Data Tooling": [
+      "docling-project/docling",
+      "dottxt-ai/outlines",
+      "microsoft/markitdown",
+      "run-llama/liteparse",
+      "VectifyAI/PageIndex"
     ],
     "Media Downloaders & Streaming": [
       "66HEX/frame",
@@ -384,6 +405,13 @@
       "webtorrent/webtorrent",
       "XiaoYouChR/Ghost-Downloader-3"
     ],
+    "Networking & File Transfer": [
+      "fujiapple852/trippy",
+      "n0-computer/iroh",
+      "p1neappleXpress/OpenFlux",
+      "schollz/croc",
+      "tailscale/tailscale"
+    ],
     "Operating Systems & Kernels": [
       "hyprwm/Hyprland",
       "omacom/omarchy",
@@ -391,17 +419,18 @@
       "tile-ai/tilelang",
       "torvalds/linux"
     ],
+    "iOS & Mobile Dev": [
+      "holzschu/ios_system",
+      "Lakr233/vphone-cli",
+      "majd/ipatool",
+      "nab138/iloader",
+      "pookjw/HermesEnabler"
+    ],
     "AI Domain Apps (Jobs / SEO / Intel)": [
       "ai-job-search-dev/ai-job-search",
       "bilawalsidhu/gods-eye-view",
       "interviewstreet/hiring-agent",
       "koala73/worldmonitor"
-    ],
-    "Browser Automation & Scraping": [
-      "D4Vinci/Scrapling",
-      "daijro/camoucat",
-      "lightpanda-io/browser",
-      "puppeteer/puppeteer"
     ],
     "Containers & Virtualization": [
       "apple/container",
@@ -409,59 +438,33 @@
       "cilium/cilium",
       "gvisor/gvisor"
     ],
-    "LLM Gateways & Routing": [
-      "BerriAI/litellm",
-      "maximhq/bifrost",
-      "NVIDIA-NeMo/Switchyard",
-      "tashfeenahmed/freellmapi"
+    "AI Codegen & Doc/Slide Generation": [
+      "abi/screenshot-to-code",
+      "hugohe3/ppt-master",
+      "thesysdev/openui"
     ],
-    "LLM Serving & Local Inference": [
-      "Crosstalk-Solutions/project-nomad",
-      "lemonade-sdk/lemonade",
-      "onyx-dot-app/onyx",
-      "Osmantic/ODS"
-    ],
-    "Networking & File Transfer": [
-      "fujiapple852/trippy",
-      "n0-computer/iroh",
-      "schollz/croc",
-      "tailscale/tailscale"
-    ],
-    "Trading & Finance (AI)": [
-      "nautechsystems/nautilus_trader",
-      "TauricResearch/TradingAgents",
-      "vnpy/vnpy",
-      "ZhuLinsen/daily_stock_analysis"
+    "Agent Orchestration & Runtimes": [
+      "herdrdev/herdr",
+      "kunchenguid/firstmate",
+      "stablyai/orca"
     ],
     "Databases & Data Platforms": [
       "drawdb-io/drawdb",
       "PostHog/posthog",
       "qdrant/qdrant"
     ],
-    "LLM / RAG Data Tooling": [
-      "dottxt-ai/outlines",
-      "microsoft/markitdown",
-      "run-llama/liteparse"
-    ],
-    "AI Codegen & Doc/Slide Generation": [
-      "abi/screenshot-to-code",
-      "hugohe3/ppt-master"
-    ],
-    "AI Video & Media": [
-      "bradautomates/claude-video",
-      "nonggde/Ai-video-production"
-    ],
-    "Agent Orchestration & Runtimes": [
-      "herdrdev/herdr",
-      "stablyai/orca"
+    "Machine Learning Frameworks": [
+      "huggingface/transformers",
+      "pytorch/pytorch",
+      "tensorflow/tensorflow"
     ],
     "Communication & Collaboration": [
       "block/buzz",
       "mattermost/mattermost"
     ],
-    "iOS & Mobile Dev": [
-      "holzschu/ios_system",
-      "majd/ipatool"
+    "Misc / Standalone": [
+      "is-a-dev/register",
+      "xai-org/x-algorithm"
     ],
     "Blockchain": [
       "bitcoin/bitcoin"
@@ -469,530 +472,11 @@
     "Geospatial & Mapping": [
       "opengeos/GeoLibre"
     ],
-    "Machine Learning Frameworks": [
-      "tensorflow/tensorflow"
-    ],
     "Math & Data Viz": [
       "3b1b/manim"
     ]
   },
   "repos": {
-    "0x4m4/hexstrike-ai": {
-      "category": "Misc / Standalone",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "language": "Python",
-      "url": "https://github.com/0x4m4/hexstrike-ai"
-    },
-    "abue-ammar/tinycast": {
-      "category": "Misc / Standalone",
-      "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
-      "language": "Swift",
-      "url": "https://github.com/abue-ammar/tinycast"
-    },
-    "actions/runner-images": {
-      "category": "Misc / Standalone",
-      "description": "GitHub Actions runner images",
-      "language": "PowerShell",
-      "url": "https://github.com/actions/runner-images"
-    },
-    "affaan-m/ECC": {
-      "category": "Misc / Standalone",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "language": "JavaScript",
-      "url": "https://github.com/affaan-m/ECC"
-    },
-    "agent-substrate/substrate": {
-      "category": "Misc / Standalone",
-      "description": "Agent Substrate: the core system",
-      "language": "Go",
-      "url": "https://github.com/agent-substrate/substrate"
-    },
-    "akitaonrails/ai-memory": {
-      "category": "Misc / Standalone",
-      "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
-      "language": "Rust",
-      "url": "https://github.com/akitaonrails/ai-memory"
-    },
-    "anthropics/financial-services": {
-      "category": "Misc / Standalone",
-      "description": "",
-      "language": "Python",
-      "url": "https://github.com/anthropics/financial-services"
-    },
-    "anthropics/knowledge-work-plugins": {
-      "category": "Misc / Standalone",
-      "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
-      "language": "Python",
-      "url": "https://github.com/anthropics/knowledge-work-plugins"
-    },
-    "apache/airflow": {
-      "category": "Misc / Standalone",
-      "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
-      "language": "Python",
-      "url": "https://github.com/apache/airflow"
-    },
-    "armory3d/armory": {
-      "category": "Misc / Standalone",
-      "description": "3D Graphics Creation Tools",
-      "language": "C",
-      "url": "https://github.com/armory3d/armory"
-    },
-    "asciimoo/nogon": {
-      "category": "Misc / Standalone",
-      "description": "Your own search engine",
-      "language": "Go",
-      "url": "https://github.com/asciimoo/nogon"
-    },
-    "backnotprop/plannotator": {
-      "category": "Misc / Standalone",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. ",
-      "language": "TypeScript",
-      "url": "https://github.com/backnotprop/plannotator"
-    },
-    "BitterSecurity/Decepticon": {
-      "category": "Misc / Standalone",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "url": "https://github.com/BitterSecurity/Decepticon"
-    },
-    "BraveOPotato/NoSignups": {
-      "category": "Misc / Standalone",
-      "description": "A list of tools that are open-source, in-browser, and require no-signups!",
-      "language": "TypeScript",
-      "url": "https://github.com/BraveOPotato/NoSignups"
-    },
-    "cactus-compute/cactus": {
-      "category": "Misc / Standalone",
-      "description": "Sub-50mb agentic, voice and vision intelligence for consumer devices.",
-      "language": "Python",
-      "url": "https://github.com/cactus-compute/cactus"
-    },
-    "cemu-project/vcpkg": {
-      "category": "Misc / Standalone",
-      "description": "C++ Library Manager for Windows, Linux, and MacOS",
-      "language": null,
-      "url": "https://github.com/cemu-project/vcpkg"
-    },
-    "cheaper-inference/OmniRoute": {
-      "category": "Misc / Standalone",
-      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-      "language": "TypeScript",
-      "url": "https://github.com/cheaper-inference/OmniRoute"
-    },
-    "Comfy-Org/ComfyUI": {
-      "category": "Misc / Standalone",
-      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-      "language": "Python",
-      "url": "https://github.com/Comfy-Org/ComfyUI"
-    },
-    "docling-project/docling": {
-      "category": "Misc / Standalone",
-      "description": "Get your documents ready for gen AI",
-      "language": "Python",
-      "url": "https://github.com/docling-project/docling"
-    },
-    "dream-num/univer": {
-      "category": "Misc / Standalone",
-      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
-      "language": "TypeScript",
-      "url": "https://github.com/dream-num/univer"
-    },
-    "e2e-inc/e2e": {
-      "category": "Misc / Standalone",
-      "description": "e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.",
-      "language": "TypeScript",
-      "url": "https://github.com/e2e-inc/e2e"
-    },
-    "Effect-TS/effect": {
-      "category": "Misc / Standalone",
-      "description": "Production-ready TypeScript for the AI era.",
-      "language": "TypeScript",
-      "url": "https://github.com/Effect-TS/effect"
-    },
-    "EpicGames/raddebugger": {
-      "category": "Misc / Standalone",
-      "description": "A native, user-mode, multi-process, graphical debugger.",
-      "language": "C",
-      "url": "https://github.com/EpicGames/raddebugger"
-    },
-    "ever-co/gauzy": {
-      "category": "Misc / Standalone",
-      "description": "Ever\u00ae Gauzy\u2122 - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co",
-      "language": "TypeScript",
-      "url": "https://github.com/ever-co/gauzy"
-    },
-    "fastapi/fastapi": {
-      "category": "Misc / Standalone",
-      "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
-      "language": "Python",
-      "url": "https://github.com/fastapi/fastapi"
-    },
-    "fastrepl/anarlog": {
-      "category": "Misc / Standalone",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "url": "https://github.com/fastrepl/anarlog"
-    },
-    "fmtlib/fmt": {
-      "category": "Misc / Standalone",
-      "description": "A modern formatting library",
-      "language": "C++",
-      "url": "https://github.com/fmtlib/fmt"
-    },
-    "getsentry/sentry": {
-      "category": "Misc / Standalone",
-      "description": "Developer-first error tracking and performance monitoring",
-      "language": "Python",
-      "url": "https://github.com/getsentry/sentry"
-    },
-    "HKUDS/CLI-Anything": {
-      "category": "Misc / Standalone",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "language": "Python",
-      "url": "https://github.com/HKUDS/CLI-Anything"
-    },
-    "huggingface/transformers": {
-      "category": "Misc / Standalone",
-      "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-      "language": "Python",
-      "url": "https://github.com/huggingface/transformers"
-    },
-    "is-a-dev/register": {
-      "category": "Misc / Standalone",
-      "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
-      "language": "JavaScript",
-      "url": "https://github.com/is-a-dev/register"
-    },
-    "jihe520/MathModelAgent": {
-      "category": "Misc / Standalone",
-      "description": "\ud83e\udd16\ud83d\udcd0\u4e13\u4e3a\u6570\u5b66\u5efa\u6a21\u8bbe\u8ba1\u7684 Agent & skills ,\u81ea\u52a8\u5b8c\u6210\u6570\u5b66\u5efa\u6a21\uff0c\u751f\u6210\u4e00\u4efd\u5b8c\u6574\u7684\u53ef\u4ee5\u76f4\u63a5\u63d0\u4ea4\u7684\u8bba\u6587\u3002 An Agent Designed for Mathematical Modeling ,Automatically complete mathmodel and generate a complete paper ready for submission.",
-      "language": "TeX",
-      "url": "https://github.com/jihe520/MathModelAgent"
-    },
-    "JustVugg/colibri": {
-      "category": "Misc / Standalone",
-      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-      "language": "C",
-      "url": "https://github.com/JustVugg/colibri"
-    },
-    "kunchenguid/firstmate": {
-      "category": "Misc / Standalone",
-      "description": "Talk to one agent. Ship with a crew.",
-      "language": "Shell",
-      "url": "https://github.com/kunchenguid/firstmate"
-    },
-    "Lakr233/vphone-cli": {
-      "category": "Misc / Standalone",
-      "description": "Run a virtual iPhone on an Apple Silicon Mac.",
-      "language": "Swift",
-      "url": "https://github.com/Lakr233/vphone-cli"
-    },
-    "langbot-app/LangBot": {
-      "category": "Misc / Standalone",
-      "description": "AI agents that work in your chats - \u8ba9 AI \u5728\u5bf9\u8bdd\u91cc\u5e72\u6d3b / Workflow\u3001Agent\u3001Knowledge\u3001Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "url": "https://github.com/langbot-app/LangBot"
-    },
-    "llvm/llvm-project": {
-      "category": "Misc / Standalone",
-      "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
-      "language": "LLVM",
-      "url": "https://github.com/llvm/llvm-project"
-    },
-    "longbridge/gpui-kit": {
-      "category": "Misc / Standalone",
-      "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
-      "language": "Rust",
-      "url": "https://github.com/longbridge/gpui-kit"
-    },
-    "lusor-ai/lusor": {
-      "category": "Misc / Standalone",
-      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "language": "TypeScript",
-      "url": "https://github.com/lusor-ai/lusor"
-    },
-    "lyogavin/airllm": {
-      "category": "Misc / Standalone",
-      "description": "AirLLM 2.8T LLM inference with single 4GB GPU",
-      "language": "Jupyter Notebook",
-      "url": "https://github.com/lyogavin/airllm"
-    },
-    "magnitudedev/magnitude": {
-      "category": "Misc / Standalone",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "url": "https://github.com/magnitudedev/magnitude"
-    },
-    "makecindy/cindy": {
-      "category": "Misc / Standalone",
-      "description": "Consider it done. The open-source AI agent that works out of the box \u00b7 \u60f3\u5230\uff0c\u5c31\u80fd\u505a\u5230\u3002\u5f00\u6e90\u3001\u5f00\u7bb1\u5373\u7528\u7684 AI Agent\u3002",
-      "language": "TypeScript",
-      "url": "https://github.com/makecindy/cindy"
-    },
-    "meituan-longcat/LongCat-Video": {
-      "category": "Misc / Standalone",
-      "description": "",
-      "language": "Python",
-      "url": "https://github.com/meituan-longcat/LongCat-Video"
-    },
-    "MeshCentral-org/MeshCentral": {
-      "category": "Misc / Standalone",
-      "description": "A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local network or over the Internet.",
-      "language": "JavaScript",
-      "url": "https://github.com/MeshCentral-org/MeshCentral"
-    },
-    "meta/astryx": {
-      "category": "Misc / Standalone",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "language": "TypeScript",
-      "url": "https://github.com/meta/astryx"
-    },
-    "microsoft/BitNet": {
-      "category": "Misc / Standalone",
-      "description": "Official inference framework for 1-bit LLMs",
-      "language": "C++",
-      "url": "https://github.com/microsoft/BitNet"
-    },
-    "microsoft/vscode": {
-      "category": "Misc / Standalone",
-      "description": "Visual Studio Code",
-      "language": "TypeScript",
-      "url": "https://github.com/microsoft/vscode"
-    },
-    "mobile-next/mobile-mcp": {
-      "category": "Misc / Standalone",
-      "description": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
-      "language": "TypeScript",
-      "url": "https://github.com/mobile-next/mobile-mcp"
-    },
-    "modular/modular": {
-      "category": "Misc / Standalone",
-      "description": "The Modular Platform (includes MAX & Mojo)",
-      "language": "Mojo",
-      "url": "https://github.com/modular/modular"
-    },
-    "mrdoob/three.js": {
-      "category": "Misc / Standalone",
-      "description": "JavaScript 3D Library.",
-      "language": "JavaScript",
-      "url": "https://github.com/mrdoob/three.js"
-    },
-    "mvt-project/mvt": {
-      "category": "Misc / Standalone",
-      "description": "MVT (Mobile Verification Toolkit) helps with conducting forensics of mobile devices in order to find signs of a potential compromise.",
-      "language": "Python",
-      "url": "https://github.com/mvt-project/mvt"
-    },
-    "nab138/iloader": {
-      "category": "Misc / Standalone",
-      "description": "User friendly sideloader",
-      "language": "TypeScript",
-      "url": "https://github.com/nab138/iloader"
-    },
-    "NationalSecurityAgency/ghidra": {
-      "category": "Misc / Standalone",
-      "description": "Ghidra is a software reverse engineering (SRE) framework",
-      "language": "Java",
-      "url": "https://github.com/NationalSecurityAgency/ghidra"
-    },
-    "nginx/nginx": {
-      "category": "Misc / Standalone",
-      "description": "The official NGINX Open Source repository.",
-      "language": "C",
-      "url": "https://github.com/nginx/nginx"
-    },
-    "NVIDIA/garak": {
-      "category": "Misc / Standalone",
-      "description": "the LLM vulnerability scanner",
-      "language": "Python",
-      "url": "https://github.com/NVIDIA/garak"
-    },
-    "odoo/odoo": {
-      "category": "Misc / Standalone",
-      "description": "Odoo. Open Source Apps To Grow Your Business.",
-      "language": "Python",
-      "url": "https://github.com/odoo/odoo"
-    },
-    "Open-Dev-Society/OpenStock": {
-      "category": "Misc / Standalone",
-      "description": "OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company insights \u2014 built openly, for everyone, forever free.",
-      "language": "TypeScript",
-      "url": "https://github.com/Open-Dev-Society/OpenStock"
-    },
-    "openbao/openbao": {
-      "category": "Misc / Standalone",
-      "description": "OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys.",
-      "language": "Go",
-      "url": "https://github.com/openbao/openbao"
-    },
-    "openvinotoolkit/openvino": {
-      "category": "Misc / Standalone",
-      "description": "OpenVINO\u2122 is an open source toolkit for optimizing and deploying AI inference",
-      "language": "C++",
-      "url": "https://github.com/openvinotoolkit/openvino"
-    },
-    "p-e-w/heretic": {
-      "category": "Misc / Standalone",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "url": "https://github.com/p-e-w/heretic"
-    },
-    "p1neappleXpress/OpenFlux": {
-      "category": "Misc / Standalone",
-      "description": "Network stack research tool. TCP tunnel with pluggable transports.",
-      "language": "Go",
-      "url": "https://github.com/p1neappleXpress/OpenFlux"
-    },
-    "petergyang/no-ai-slop": {
-      "category": "Misc / Standalone",
-      "description": "Removes 20+ patterns of AI slop from any piece of writing.",
-      "language": "Python",
-      "url": "https://github.com/petergyang/no-ai-slop"
-    },
-    "phone-harness/phone-harness": {
-      "category": "Misc / Standalone",
-      "description": "let your agent control your phone",
-      "language": "Python",
-      "url": "https://github.com/phone-harness/phone-harness"
-    },
-    "pnpm/pnpm": {
-      "category": "Misc / Standalone",
-      "description": "Fast, disk space efficient package manager",
-      "language": "Rust",
-      "url": "https://github.com/pnpm/pnpm"
-    },
-    "pookjw/HermesEnabler": {
-      "category": "Misc / Standalone",
-      "description": "Enable Herm\u00e8s Watch Faces on any Apple Watch devices",
-      "language": "Objective-C",
-      "url": "https://github.com/pookjw/HermesEnabler"
-    },
-    "pydantic/monty": {
-      "category": "Misc / Standalone",
-      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "language": "Rust",
-      "url": "https://github.com/pydantic/monty"
-    },
-    "pytorch/pytorch": {
-      "category": "Misc / Standalone",
-      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-      "language": "Python",
-      "url": "https://github.com/pytorch/pytorch"
-    },
-    "RibShark/OmniDrive": {
-      "category": "Misc / Standalone",
-      "description": "",
-      "language": "Assembly",
-      "url": "https://github.com/RibShark/OmniDrive"
-    },
-    "Robbyant/lingbot-map": {
-      "category": "Misc / Standalone",
-      "description": "[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
-      "language": "Python",
-      "url": "https://github.com/Robbyant/lingbot-map"
-    },
-    "spotify/portal-ai-plugins": {
-      "category": "Misc / Standalone",
-      "description": "",
-      "language": "TypeScript",
-      "url": "https://github.com/spotify/portal-ai-plugins"
-    },
-    "storytold/artcraft": {
-      "category": "Misc / Standalone",
-      "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
-      "language": "Rust",
-      "url": "https://github.com/storytold/artcraft"
-    },
-    "supabase/supabase": {
-      "category": "Misc / Standalone",
-      "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-      "language": "TypeScript",
-      "url": "https://github.com/supabase/supabase"
-    },
-    "superdesigndev/treg": {
-      "category": "Misc / Standalone",
-      "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
-      "language": "Python",
-      "url": "https://github.com/superdesigndev/treg"
-    },
-    "SWE-agent/mini-swe-agent": {
-      "category": "Misc / Standalone",
-      "description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo\u2014but scores >74% on SWE-bench verified!",
-      "language": "Python",
-      "url": "https://github.com/SWE-agent/mini-swe-agent"
-    },
-    "tangyudi/Ai-Learn": {
-      "category": "Misc / Standalone",
-      "description": "\u4eba\u5de5\u667a\u80fd\u5b66\u4e60\u8def\u7ebf\u56fe\uff0c\u6574\u7406\u8fd1200\u4e2a\u5b9e\u6218\u6848\u4f8b\u4e0e\u9879\u76ee\uff0c\u514d\u8d39\u63d0\u4f9b\u914d\u5957\u6559\u6750\uff0c\u96f6\u57fa\u7840\u5165\u95e8\uff0c\u5c31\u4e1a\u5b9e\u6218\uff01\u5305\u62ec\uff1aPython\uff0c\u6570\u5b66\uff0c\u673a\u5668\u5b66\u4e60\uff0c\u6570\u636e\u5206\u6790\uff0c\u6df1\u5ea6\u5b66\u4e60\uff0c\u8ba1\u7b97\u673a\u89c6\u89c9\uff0c\u81ea\u7136\u8bed\u8a00\u5904\u7406\uff0cPyTorch tensorflow machine-learning,deep-learning data-analysis data-mining mathematics data-science artificial-intelligence python tensorflow tensorflow2 caffe keras pytorch algorithm numpy pandas matplotlib seaborn nlp cv\u7b49\u70ed\u95e8\u9886\u57df",
-      "language": null,
-      "url": "https://github.com/tangyudi/Ai-Learn"
-    },
-    "thesysdev/openui": {
-      "category": "Misc / Standalone",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "url": "https://github.com/thesysdev/openui"
-    },
-    "toeverything/AFFiNE": {
-      "category": "Misc / Standalone",
-      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [\u0259\u2018fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
-      "language": "TypeScript",
-      "url": "https://github.com/toeverything/AFFiNE"
-    },
-    "tokio-rs/topcoat": {
-      "category": "Misc / Standalone",
-      "description": "A batteries-included framework for building web apps",
-      "language": "Rust",
-      "url": "https://github.com/tokio-rs/topcoat"
-    },
-    "Tracer-Cloud/opensre": {
-      "category": "Misc / Standalone",
-      "description": "The open-source agent for CI/CD reliability.",
-      "language": "Python",
-      "url": "https://github.com/Tracer-Cloud/opensre"
-    },
-    "trycua/cua": {
-      "category": "Misc / Standalone",
-      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
-      "language": "Rust",
-      "url": "https://github.com/trycua/cua"
-    },
-    "VectifyAI/PageIndex": {
-      "category": "Misc / Standalone",
-      "description": "\ud83d\udcd1 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
-      "language": "Python",
-      "url": "https://github.com/VectifyAI/PageIndex"
-    },
-    "vercel-labs/agent-browser": {
-      "category": "Misc / Standalone",
-      "description": "Browser automation CLI for AI agents",
-      "language": "Rust",
-      "url": "https://github.com/vercel-labs/agent-browser"
-    },
-    "vorssaint/vorssaint-utils": {
-      "category": "Misc / Standalone",
-      "description": "Free and open-source macOS menu bar toolkit.",
-      "language": "Swift",
-      "url": "https://github.com/vorssaint/vorssaint-utils"
-    },
-    "we-promise/sure": {
-      "category": "Misc / Standalone",
-      "description": "The personal finance app for everyone (by everyone)",
-      "language": "Ruby",
-      "url": "https://github.com/we-promise/sure"
-    },
-    "xai-org/x-algorithm": {
-      "category": "Misc / Standalone",
-      "description": "Algorithm powering the For You feed on X",
-      "language": "Rust",
-      "url": "https://github.com/xai-org/x-algorithm"
-    },
-    "yetone/magpie": {
-      "category": "Misc / Standalone",
-      "description": "Pool every plan you pay for \u2014 Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more \u2014 and use them in any agent: Claude Code, Codex, Claude Desktop\u2026 When one runs out, the next takes over.",
-      "language": "Go",
-      "url": "https://github.com/yetone/magpie"
-    },
     "AgriciDaniel/claude-seo": {
       "category": "Agent Skills",
       "description": "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data.",
@@ -1010,6 +494,18 @@
       "description": "",
       "language": "Kotlin",
       "url": "https://github.com/android/skills"
+    },
+    "anthropics/financial-services": {
+      "category": "Agent Skills",
+      "description": "",
+      "language": "Python",
+      "url": "https://github.com/anthropics/financial-services"
+    },
+    "anthropics/knowledge-work-plugins": {
+      "category": "Agent Skills",
+      "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+      "language": "Python",
+      "url": "https://github.com/anthropics/knowledge-work-plugins"
     },
     "anthropics/skills": {
       "category": "Agent Skills",
@@ -1124,6 +620,12 @@
       "description": "A collection of agent skills that help you build great interfaces.",
       "language": "Markdown",
       "url": "https://github.com/jakubkrehel/skills"
+    },
+    "jihe520/MathModelAgent": {
+      "category": "Agent Skills",
+      "description": "\ud83e\udd16\ud83d\udcd0\u4e13\u4e3a\u6570\u5b66\u5efa\u6a21\u8bbe\u8ba1\u7684 Agent & skills ,\u81ea\u52a8\u5b8c\u6210\u6570\u5b66\u5efa\u6a21\uff0c\u751f\u6210\u4e00\u4efd\u5b8c\u6574\u7684\u53ef\u4ee5\u76f4\u63a5\u63d0\u4ea4\u7684\u8bba\u6587\u3002 An Agent Designed for Mathematical Modeling ,Automatically complete mathmodel and generate a complete paper ready for submission.",
+      "language": "TeX",
+      "url": "https://github.com/jihe520/MathModelAgent"
     },
     "jordan-gibbs/hyperresearch": {
       "category": "Agent Skills",
@@ -1245,6 +747,12 @@
       "language": "Rust",
       "url": "https://github.com/pbakaus/impeccable"
     },
+    "petergyang/no-ai-slop": {
+      "category": "Agent Skills",
+      "description": "Removes 20+ patterns of AI slop from any piece of writing.",
+      "language": "Python",
+      "url": "https://github.com/petergyang/no-ai-slop"
+    },
     "shanraisshan/claude-code-best-practice": {
       "category": "Agent Skills",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
@@ -1256,6 +764,12 @@
       "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "url": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    "spotify/portal-ai-plugins": {
+      "category": "Agent Skills",
+      "description": "",
+      "language": "TypeScript",
+      "url": "https://github.com/spotify/portal-ai-plugins"
     },
     "tech-leads-club/agent-skills": {
       "category": "Agent Skills",
@@ -1299,6 +813,12 @@
       "language": "PowerShell",
       "url": "https://github.com/zhaoxuya520/reverse-skill"
     },
+    "abue-ammar/tinycast": {
+      "category": "Developer Tools & CLI",
+      "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
+      "language": "Swift",
+      "url": "https://github.com/abue-ammar/tinycast"
+    },
     "ai-openshell/openshell": {
       "category": "Developer Tools & CLI",
       "description": "OpenShell is the safe, private runtime for autonomous AI agents.",
@@ -1328,6 +848,24 @@
       "description": "\u2728 Shell history and AI agent sessions, searchable, resumable and synced across machines",
       "language": "Rust",
       "url": "https://github.com/atuinsh/atuin"
+    },
+    "cemu-project/vcpkg": {
+      "category": "Developer Tools & CLI",
+      "description": "C++ Library Manager for Windows, Linux, and MacOS",
+      "language": null,
+      "url": "https://github.com/cemu-project/vcpkg"
+    },
+    "e2e-inc/e2e": {
+      "category": "Developer Tools & CLI",
+      "description": "e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.",
+      "language": "TypeScript",
+      "url": "https://github.com/e2e-inc/e2e"
+    },
+    "EpicGames/raddebugger": {
+      "category": "Developer Tools & CLI",
+      "description": "A native, user-mode, multi-process, graphical debugger.",
+      "language": "C",
+      "url": "https://github.com/EpicGames/raddebugger"
     },
     "google/benchmark": {
       "category": "Developer Tools & CLI",
@@ -1359,17 +897,35 @@
       "language": "Go",
       "url": "https://github.com/kunchenguid/no-mistakes"
     },
+    "llvm/llvm-project": {
+      "category": "Developer Tools & CLI",
+      "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
+      "language": "LLVM",
+      "url": "https://github.com/llvm/llvm-project"
+    },
     "max-sixty/worktrunk": {
       "category": "Developer Tools & CLI",
       "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
       "language": "Rust",
       "url": "https://github.com/max-sixty/worktrunk"
     },
+    "microsoft/vscode": {
+      "category": "Developer Tools & CLI",
+      "description": "Visual Studio Code",
+      "language": "TypeScript",
+      "url": "https://github.com/microsoft/vscode"
+    },
     "pablostanley/yoinks": {
       "category": "Developer Tools & CLI",
       "description": "yoink any video from your terminal. no shady ads.",
       "language": "TypeScript",
       "url": "https://github.com/pablostanley/yoinks"
+    },
+    "pnpm/pnpm": {
+      "category": "Developer Tools & CLI",
+      "description": "Fast, disk space efficient package manager",
+      "language": "Rust",
+      "url": "https://github.com/pnpm/pnpm"
     },
     "prettier/prettier": {
       "category": "Developer Tools & CLI",
@@ -1388,6 +944,12 @@
       "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
       "language": "TypeScript",
       "url": "https://github.com/Tencent/BrowserSkill"
+    },
+    "vorssaint/vorssaint-utils": {
+      "category": "Developer Tools & CLI",
+      "description": "Free and open-source macOS menu bar toolkit.",
+      "language": "Swift",
+      "url": "https://github.com/vorssaint/vorssaint-utils"
     },
     "WerWolv/ImHex": {
       "category": "Developer Tools & CLI",
@@ -1413,6 +975,132 @@
       "language": "Go",
       "url": "https://github.com/yorukot/superfile"
     },
+    "agent-substrate/substrate": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "Agent Substrate: the core system",
+      "language": "Go",
+      "url": "https://github.com/agent-substrate/substrate"
+    },
+    "akitaonrails/ai-memory": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
+      "language": "Rust",
+      "url": "https://github.com/akitaonrails/ai-memory"
+    },
+    "alibaba/page-agent": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "JavaScript in-page GUI agent. Control web interfaces with natural language.",
+      "language": "TypeScript",
+      "url": "https://github.com/alibaba/page-agent"
+    },
+    "citrolabs/ego-lite": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "language": "JavaScript",
+      "url": "https://github.com/citrolabs/ego-lite"
+    },
+    "cloudflare/cloudflare-os": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company\u2019s context and systems.",
+      "language": "TypeScript",
+      "url": "https://github.com/cloudflare/cloudflare-os"
+    },
+    "cloudflare/computer": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "Give your agent a computer \ud83d\udc7e",
+      "language": "TypeScript",
+      "url": "https://github.com/cloudflare/computer"
+    },
+    "cocoindex-io/cocoindex": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "Incremental engine for long horizon agents \ud83c\udf1f Star if you like it!",
+      "language": "Rust",
+      "url": "https://github.com/cocoindex-io/cocoindex"
+    },
+    "hindsightai/hindsight": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "url": "https://github.com/hindsightai/hindsight"
+    },
+    "lusor-ai/lusor": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "language": "TypeScript",
+      "url": "https://github.com/lusor-ai/lusor"
+    },
+    "milind-soni/OpenMausBot": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "language": "TypeScript",
+      "url": "https://github.com/milind-soni/OpenMausBot"
+    },
+    "mobile-next/mobile-mcp": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
+      "language": "TypeScript",
+      "url": "https://github.com/mobile-next/mobile-mcp"
+    },
+    "n8n-io/nod": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+      "language": "TypeScript",
+      "url": "https://github.com/n8n-io/nod"
+    },
+    "nashsu/llm_wiki": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base \u2014 automatically. Instead of traditional RAG (retrieve-and-answer from scratch every time), the LLM incrementally builds and maintains a persistent wiki from your sources\u3002",
+      "language": "TypeScript",
+      "url": "https://github.com/nashsu/llm_wiki"
+    },
+    "Panniantong/Agent-Reach": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
+      "language": "Python",
+      "url": "https://github.com/Panniantong/Agent-Reach"
+    },
+    "phone-harness/phone-harness": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "let your agent control your phone",
+      "language": "Python",
+      "url": "https://github.com/phone-harness/phone-harness"
+    },
+    "rivet-dev/agentos": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "Tiny, fast, Linux-compatible sandboxes. Powered by WebAssembly.",
+      "language": "Rust",
+      "url": "https://github.com/rivet-dev/agentos"
+    },
+    "superdesigndev/treg": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+      "language": "Python",
+      "url": "https://github.com/superdesigndev/treg"
+    },
+    "TencentCloud/TencentDB-Agent-Memory": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents \u2014 turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
+      "language": "TypeScript",
+      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory"
+    },
+    "topoteretes/cognee": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "Cognee: AI Memory for Agents",
+      "language": "Python",
+      "url": "https://github.com/topoteretes/cognee"
+    },
+    "trycua/cua": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "language": "Rust",
+      "url": "https://github.com/trycua/cua"
+    },
+    "volcengine/OpenViking": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
+      "language": "Python",
+      "url": "https://github.com/volcengine/OpenViking"
+    },
     "aishwaryanr/awesome-generative-ai-guide": {
       "category": "Learning, Courses & Awesome Lists",
       "description": "A one stop repository for generative AI research updates, interview resources, notebooks and much more!",
@@ -1424,6 +1112,12 @@
       "description": "Apache Ossie, industry wide specification effort to standardize how we exchange semantic metadata across analytics, AI and BI platforms, providing a vendor neutral, single source of truth for semantic data",
       "language": "Python",
       "url": "https://github.com/apache/ossie"
+    },
+    "BraveOPotato/NoSignups": {
+      "category": "Learning, Courses & Awesome Lists",
+      "description": "A list of tools that are open-source, in-browser, and require no-signups!",
+      "language": "TypeScript",
+      "url": "https://github.com/BraveOPotato/NoSignups"
     },
     "byoungd/up": {
       "category": "Learning, Courses & Awesome Lists",
@@ -1521,6 +1215,12 @@
       "language": "JavaScript",
       "url": "https://github.com/sohzm/cheating-daddy"
     },
+    "tangyudi/Ai-Learn": {
+      "category": "Learning, Courses & Awesome Lists",
+      "description": "\u4eba\u5de5\u667a\u80fd\u5b66\u4e60\u8def\u7ebf\u56fe\uff0c\u6574\u7406\u8fd1200\u4e2a\u5b9e\u6218\u6848\u4f8b\u4e0e\u9879\u76ee\uff0c\u514d\u8d39\u63d0\u4f9b\u914d\u5957\u6559\u6750\uff0c\u96f6\u57fa\u7840\u5165\u95e8\uff0c\u5c31\u4e1a\u5b9e\u6218\uff01\u5305\u62ec\uff1aPython\uff0c\u6570\u5b66\uff0c\u673a\u5668\u5b66\u4e60\uff0c\u6570\u636e\u5206\u6790\uff0c\u6df1\u5ea6\u5b66\u4e60\uff0c\u8ba1\u7b97\u673a\u89c6\u89c9\uff0c\u81ea\u7136\u8bed\u8a00\u5904\u7406\uff0cPyTorch tensorflow machine-learning,deep-learning data-analysis data-mining mathematics data-science artificial-intelligence python tensorflow tensorflow2 caffe keras pytorch algorithm numpy pandas matplotlib seaborn nlp cv\u7b49\u70ed\u95e8\u9886\u57df",
+      "language": null,
+      "url": "https://github.com/tangyudi/Ai-Learn"
+    },
     "vinta/awesome-python": {
       "category": "Learning, Courses & Awesome Lists",
       "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
@@ -1532,6 +1232,12 @@
       "description": "Ultimate camera streaming application and universal low-latency media gateway",
       "language": "Go",
       "url": "https://github.com/AlexxIT/go2rtc"
+    },
+    "asciimoo/nogon": {
+      "category": "Self-Hosted / Homelab / Dashboards",
+      "description": "Your own search engine",
+      "language": "Go",
+      "url": "https://github.com/asciimoo/nogon"
     },
     "audiobookshelf/audiobookshelf": {
       "category": "Self-Hosted / Homelab / Dashboards",
@@ -1562,6 +1268,12 @@
       "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
       "language": "JavaScript",
       "url": "https://github.com/DuarteSantos8/openGym"
+    },
+    "ever-co/gauzy": {
+      "category": "Self-Hosted / Homelab / Dashboards",
+      "description": "Ever\u00ae Gauzy\u2122 - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co",
+      "language": "TypeScript",
+      "url": "https://github.com/ever-co/gauzy"
     },
     "glanceapp/glance": {
       "category": "Self-Hosted / Homelab / Dashboards",
@@ -1605,11 +1317,11 @@
       "language": "Vue",
       "url": "https://github.com/lissy93/dashy"
     },
-    "milind-soni/OpenMausBot": {
+    "MeshCentral-org/MeshCentral": {
       "category": "Self-Hosted / Homelab / Dashboards",
-      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-      "language": "TypeScript",
-      "url": "https://github.com/milind-soni/OpenMausBot"
+      "description": "A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local network or over the Internet.",
+      "language": "JavaScript",
+      "url": "https://github.com/MeshCentral-org/MeshCentral"
     },
     "n8n-io/n8n": {
       "category": "Self-Hosted / Homelab / Dashboards",
@@ -1617,11 +1329,11 @@
       "language": "TypeScript",
       "url": "https://github.com/n8n-io/n8n"
     },
-    "n8n-io/nod": {
+    "odoo/odoo": {
       "category": "Self-Hosted / Homelab / Dashboards",
-      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "language": "TypeScript",
-      "url": "https://github.com/n8n-io/nod"
+      "description": "Odoo. Open Source Apps To Grow Your Business.",
+      "language": "Python",
+      "url": "https://github.com/odoo/odoo"
     },
     "open-webui/open-webui": {
       "category": "Self-Hosted / Homelab / Dashboards",
@@ -1641,11 +1353,23 @@
       "language": "Nim",
       "url": "https://github.com/zedeus/nitter"
     },
+    "affaan-m/ECC": {
+      "category": "Coding-Agent Tooling & Add-ons",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "url": "https://github.com/affaan-m/ECC"
+    },
     "alphaXiv/OpenResearch": {
       "category": "Coding-Agent Tooling & Add-ons",
       "description": "Turn your coding agents into research agents",
       "language": "Rust",
       "url": "https://github.com/alphaXiv/OpenResearch"
+    },
+    "backnotprop/plannotator": {
+      "category": "Coding-Agent Tooling & Add-ons",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. ",
+      "language": "TypeScript",
+      "url": "https://github.com/backnotprop/plannotator"
     },
     "browser-use/video-use": {
       "category": "Coding-Agent Tooling & Add-ons",
@@ -1695,6 +1419,12 @@
       "language": "Python",
       "url": "https://github.com/headroomlabs-ai/headroom"
     },
+    "HKUDS/CLI-Anything": {
+      "category": "Coding-Agent Tooling & Add-ons",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "url": "https://github.com/HKUDS/CLI-Anything"
+    },
     "jarrodwatts/claude-hud": {
       "category": "Coding-Agent Tooling & Add-ons",
       "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
@@ -1725,6 +1455,12 @@
       "language": "TypeScript",
       "url": "https://github.com/PurpleDoubleD/locally-uncensored"
     },
+    "pydantic/monty": {
+      "category": "Coding-Agent Tooling & Add-ons",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "language": "Rust",
+      "url": "https://github.com/pydantic/monty"
+    },
     "raullenchai/Rapid-MLX": {
       "category": "Coding-Agent Tooling & Add-ons",
       "description": "Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on reliable tool calling for coding agents. Up to 4\u00d7 faster than Apple's MLX (mlx-lm) on the same weights.",
@@ -1736,6 +1472,186 @@
       "description": "Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins",
       "language": "TypeScript",
       "url": "https://github.com/vastsa/PI-Desktop"
+    },
+    "0x4m4/hexstrike-ai": {
+      "category": "Security, Pentest & OSINT",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "url": "https://github.com/0x4m4/hexstrike-ai"
+    },
+    "BitterSecurity/Decepticon": {
+      "category": "Security, Pentest & OSINT",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    "CloakHQ/CloakBrowser": {
+      "category": "Security, Pentest & OSINT",
+      "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+      "language": "Python",
+      "url": "https://github.com/CloakHQ/CloakBrowser"
+    },
+    "HunxByts/GhostTrack": {
+      "category": "Security, Pentest & OSINT",
+      "description": "Useful tool to track location or mobile number",
+      "language": "Python",
+      "url": "https://github.com/HunxByts/GhostTrack"
+    },
+    "lissy93/web-check": {
+      "category": "Security, Pentest & OSINT",
+      "description": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f All-in-one OSINT tool for analysing any website",
+      "language": "TypeScript",
+      "url": "https://github.com/lissy93/web-check"
+    },
+    "logto-io/logto": {
+      "category": "Security, Pentest & OSINT",
+      "description": "\ud83e\uddd1\u200d\ud83d\ude80 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
+      "language": "TypeScript",
+      "url": "https://github.com/logto-io/logto"
+    },
+    "Mebus/cupp": {
+      "category": "Security, Pentest & OSINT",
+      "description": "Common User Passwords Profiler (CUPP)",
+      "language": "Python",
+      "url": "https://github.com/Mebus/cupp"
+    },
+    "megadose/holehe": {
+      "category": "Security, Pentest & OSINT",
+      "description": "holehe allows you to check if the mail is used on different sites like twitter, instagram and will retrieve information on sites with the forgotten password function.",
+      "language": "Python",
+      "url": "https://github.com/megadose/holehe"
+    },
+    "mvt-project/mvt": {
+      "category": "Security, Pentest & OSINT",
+      "description": "MVT (Mobile Verification Toolkit) helps with conducting forensics of mobile devices in order to find signs of a potential compromise.",
+      "language": "Python",
+      "url": "https://github.com/mvt-project/mvt"
+    },
+    "NationalSecurityAgency/ghidra": {
+      "category": "Security, Pentest & OSINT",
+      "description": "Ghidra is a software reverse engineering (SRE) framework",
+      "language": "Java",
+      "url": "https://github.com/NationalSecurityAgency/ghidra"
+    },
+    "NVIDIA/garak": {
+      "category": "Security, Pentest & OSINT",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "url": "https://github.com/NVIDIA/garak"
+    },
+    "sherlock-project/sherlock": {
+      "category": "Security, Pentest & OSINT",
+      "description": "Hunt down social media accounts by username across social networks",
+      "language": "Python",
+      "url": "https://github.com/sherlock-project/sherlock"
+    },
+    "soxoj/maigret": {
+      "category": "Security, Pentest & OSINT",
+      "description": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f Collect a dossier on a person by username from 6K websites",
+      "language": "Python",
+      "url": "https://github.com/soxoj/maigret"
+    },
+    "techchipnet/CamPhish": {
+      "category": "Security, Pentest & OSINT",
+      "description": "Grab cam shots & GPS location from target's phone front camera or PC webcam just sending a link.",
+      "language": "HTML",
+      "url": "https://github.com/techchipnet/CamPhish"
+    },
+    "usestrix/strix": {
+      "category": "Security, Pentest & OSINT",
+      "description": "Open-source AI penetration testing tool to find and fix your app\u2019s vulnerabilities.",
+      "language": "Python",
+      "url": "https://github.com/usestrix/strix"
+    },
+    "vxunderground/MalwareSourceCode": {
+      "category": "Security, Pentest & OSINT",
+      "description": "Collection of malware source code for a variety of platforms in an array of different programming languages.",
+      "language": "Assembly",
+      "url": "https://github.com/vxunderground/MalwareSourceCode"
+    },
+    "agentscope-ai/agentscope": {
+      "category": "AI Agent Frameworks & Platforms",
+      "description": "Build and run agents you can see, understand and trust.",
+      "language": "Python",
+      "url": "https://github.com/agentscope-ai/agentscope"
+    },
+    "aiwaves-cn/agents": {
+      "category": "AI Agent Frameworks & Platforms",
+      "description": "An Open-source Framework for Data-centric, Self-evolving Autonomous Language Agents",
+      "language": "Python",
+      "url": "https://github.com/aiwaves-cn/agents"
+    },
+    "AstrBotDevs/AstrBot": {
+      "category": "AI Agent Frameworks & Platforms",
+      "description": "\u5728\u804a\u5929\u5de5\u5177\u4e2d\u6253\u9020\u4f60\u60f3\u8981\u7684 AI Agent\u3002/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. \u2728",
+      "language": "Python",
+      "url": "https://github.com/AstrBotDevs/AstrBot"
+    },
+    "danielmiessler/Fabric": {
+      "category": "AI Agent Frameworks & Platforms",
+      "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
+      "language": "Go",
+      "url": "https://github.com/danielmiessler/Fabric"
+    },
+    "FlowiseAI/Flowise": {
+      "category": "AI Agent Frameworks & Platforms",
+      "description": "Build AI Agents, Visually",
+      "language": "TypeScript",
+      "url": "https://github.com/FlowiseAI/Flowise"
+    },
+    "HKUDS/DeepTutor": {
+      "category": "AI Agent Frameworks & Platforms",
+      "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
+      "language": "Python",
+      "url": "https://github.com/HKUDS/DeepTutor"
+    },
+    "langbot-app/LangBot": {
+      "category": "AI Agent Frameworks & Platforms",
+      "description": "AI agents that work in your chats - \u8ba9 AI \u5728\u5bf9\u8bdd\u91cc\u5e72\u6d3b / Workflow\u3001Agent\u3001Knowledge\u3001Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    "LibreChat-AI/LibreChat": {
+      "category": "AI Agent Frameworks & Platforms",
+      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+      "language": "TypeScript",
+      "url": "https://github.com/LibreChat-AI/LibreChat"
+    },
+    "makecindy/cindy": {
+      "category": "AI Agent Frameworks & Platforms",
+      "description": "Consider it done. The open-source AI agent that works out of the box \u00b7 \u60f3\u5230\uff0c\u5c31\u80fd\u505a\u5230\u3002\u5f00\u6e90\u3001\u5f00\u7bb1\u5373\u7528\u7684 AI Agent\u3002",
+      "language": "TypeScript",
+      "url": "https://github.com/makecindy/cindy"
+    },
+    "NousResearch/hermes-agent": {
+      "category": "AI Agent Frameworks & Platforms",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    "strands-agents/harness-sdk": {
+      "category": "AI Agent Frameworks & Platforms",
+      "description": "Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any model, any cloud.",
+      "language": "TypeScript",
+      "url": "https://github.com/strands-agents/harness-sdk"
+    },
+    "TencentCloud/Octop": {
+      "category": "AI Agent Frameworks & Platforms",
+      "description": "A smarter, self-hosted AI assistant \u2014 multi-user, multi-agent.",
+      "language": "Python",
+      "url": "https://github.com/TencentCloud/Octop"
+    },
+    "THU-MAIC/OpenMAIC": {
+      "category": "AI Agent Frameworks & Platforms",
+      "description": "Open Multi-Agent Interactive Classroom \u2014 Get an immersive, multi-agent learning experience in just one click",
+      "language": "TypeScript",
+      "url": "https://github.com/THU-MAIC/OpenMAIC"
+    },
+    "ToolJet/ToolJet": {
+      "category": "AI Agent Frameworks & Platforms",
+      "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP \ud83d\ude80",
+      "language": "HTML",
+      "url": "https://github.com/ToolJet/ToolJet"
     },
     "1jehuang/jcode": {
       "category": "Coding Agents",
@@ -1803,6 +1719,12 @@
       "language": "Rust",
       "url": "https://github.com/PrimeIntellect-ai/prime-agent"
     },
+    "SWE-agent/mini-swe-agent": {
+      "category": "Coding Agents",
+      "description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo\u2014but scores >74% on SWE-bench verified!",
+      "language": "Python",
+      "url": "https://github.com/SWE-agent/mini-swe-agent"
+    },
     "Twigpine/openclaude": {
       "category": "Coding Agents",
       "description": "Open terminal for any LLM",
@@ -1815,149 +1737,89 @@
       "language": "TypeScript",
       "url": "https://github.com/Zoo-Code-Org/Zoo-Code"
     },
-    "agentscope-ai/agentscope": {
-      "category": "AI Agent Frameworks & Platforms",
-      "description": "Build and run agents you can see, understand and trust.",
-      "language": "Python",
-      "url": "https://github.com/agentscope-ai/agentscope"
-    },
-    "aiwaves-cn/agents": {
-      "category": "AI Agent Frameworks & Platforms",
-      "description": "An Open-source Framework for Data-centric, Self-evolving Autonomous Language Agents",
-      "language": "Python",
-      "url": "https://github.com/aiwaves-cn/agents"
-    },
-    "AstrBotDevs/AstrBot": {
-      "category": "AI Agent Frameworks & Platforms",
-      "description": "\u5728\u804a\u5929\u5de5\u5177\u4e2d\u6253\u9020\u4f60\u60f3\u8981\u7684 AI Agent\u3002/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. \u2728",
-      "language": "Python",
-      "url": "https://github.com/AstrBotDevs/AstrBot"
-    },
-    "danielmiessler/Fabric": {
-      "category": "AI Agent Frameworks & Platforms",
-      "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
-      "language": "Go",
-      "url": "https://github.com/danielmiessler/Fabric"
-    },
-    "FlowiseAI/Flowise": {
-      "category": "AI Agent Frameworks & Platforms",
-      "description": "Build AI Agents, Visually",
-      "language": "TypeScript",
-      "url": "https://github.com/FlowiseAI/Flowise"
-    },
-    "HKUDS/DeepTutor": {
-      "category": "AI Agent Frameworks & Platforms",
-      "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
-      "language": "Python",
-      "url": "https://github.com/HKUDS/DeepTutor"
-    },
-    "LibreChat-AI/LibreChat": {
-      "category": "AI Agent Frameworks & Platforms",
-      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
-      "language": "TypeScript",
-      "url": "https://github.com/LibreChat-AI/LibreChat"
-    },
-    "NousResearch/hermes-agent": {
-      "category": "AI Agent Frameworks & Platforms",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "url": "https://github.com/NousResearch/hermes-agent"
-    },
-    "strands-agents/harness-sdk": {
-      "category": "AI Agent Frameworks & Platforms",
-      "description": "Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any model, any cloud.",
-      "language": "TypeScript",
-      "url": "https://github.com/strands-agents/harness-sdk"
-    },
-    "TencentCloud/Octop": {
-      "category": "AI Agent Frameworks & Platforms",
-      "description": "A smarter, self-hosted AI assistant \u2014 multi-user, multi-agent.",
-      "language": "Python",
-      "url": "https://github.com/TencentCloud/Octop"
-    },
-    "THU-MAIC/OpenMAIC": {
-      "category": "AI Agent Frameworks & Platforms",
-      "description": "Open Multi-Agent Interactive Classroom \u2014 Get an immersive, multi-agent learning experience in just one click",
-      "language": "TypeScript",
-      "url": "https://github.com/THU-MAIC/OpenMAIC"
-    },
-    "ToolJet/ToolJet": {
-      "category": "AI Agent Frameworks & Platforms",
-      "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP \ud83d\ude80",
-      "language": "HTML",
-      "url": "https://github.com/ToolJet/ToolJet"
-    },
-    "alibaba/page-agent": {
-      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
-      "description": "JavaScript in-page GUI agent. Control web interfaces with natural language.",
-      "language": "TypeScript",
-      "url": "https://github.com/alibaba/page-agent"
-    },
-    "citrolabs/ego-lite": {
-      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
-      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+    "bigskysoftware/htmx": {
+      "category": "Web & App Frameworks",
+      "description": "</> htmx - high power tools for HTML",
       "language": "JavaScript",
-      "url": "https://github.com/citrolabs/ego-lite"
+      "url": "https://github.com/bigskysoftware/htmx"
     },
-    "cloudflare/cloudflare-os": {
-      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
-      "description": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company\u2019s context and systems.",
-      "language": "TypeScript",
-      "url": "https://github.com/cloudflare/cloudflare-os"
-    },
-    "cloudflare/computer": {
-      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
-      "description": "Give your agent a computer \ud83d\udc7e",
-      "language": "TypeScript",
-      "url": "https://github.com/cloudflare/computer"
-    },
-    "cocoindex-io/cocoindex": {
-      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
-      "description": "Incremental engine for long horizon agents \ud83c\udf1f Star if you like it!",
+    "DioxusLabs/dioxus": {
+      "category": "Web & App Frameworks",
+      "description": "Fullstack app framework for web, desktop, and mobile.",
       "language": "Rust",
-      "url": "https://github.com/cocoindex-io/cocoindex"
+      "url": "https://github.com/DioxusLabs/dioxus"
     },
-    "hindsightai/hindsight": {
-      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
-      "description": "Hindsight: Agent Memory That Learns",
+    "django/django": {
+      "category": "Web & App Frameworks",
+      "description": "The Web framework for perfectionists with deadlines.",
       "language": "Python",
-      "url": "https://github.com/hindsightai/hindsight"
+      "url": "https://github.com/django/django"
     },
-    "nashsu/llm_wiki": {
-      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
-      "description": "LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base \u2014 automatically. Instead of traditional RAG (retrieve-and-answer from scratch every time), the LLM incrementally builds and maintains a persistent wiki from your sources\u3002",
+    "dream-num/univer": {
+      "category": "Web & App Frameworks",
+      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
-      "url": "https://github.com/nashsu/llm_wiki"
+      "url": "https://github.com/dream-num/univer"
     },
-    "Panniantong/Agent-Reach": {
-      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
+    "Effect-TS/effect": {
+      "category": "Web & App Frameworks",
+      "description": "Production-ready TypeScript for the AI era.",
+      "language": "TypeScript",
+      "url": "https://github.com/Effect-TS/effect"
+    },
+    "fastapi/fastapi": {
+      "category": "Web & App Frameworks",
+      "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
       "language": "Python",
-      "url": "https://github.com/Panniantong/Agent-Reach"
+      "url": "https://github.com/fastapi/fastapi"
     },
-    "rivet-dev/agentos": {
-      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
-      "description": "Tiny, fast, Linux-compatible sandboxes. Powered by WebAssembly.",
+    "flutter/flutter": {
+      "category": "Web & App Frameworks",
+      "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
+      "language": "Dart",
+      "url": "https://github.com/flutter/flutter"
+    },
+    "gofiber/fiber": {
+      "category": "Web & App Frameworks",
+      "description": "\u26a1\ufe0f Express inspired web framework written in Go",
+      "language": "Go",
+      "url": "https://github.com/gofiber/fiber"
+    },
+    "mrdoob/three.js": {
+      "category": "Web & App Frameworks",
+      "description": "JavaScript 3D Library.",
+      "language": "JavaScript",
+      "url": "https://github.com/mrdoob/three.js"
+    },
+    "oven-sh/bun": {
+      "category": "Web & App Frameworks",
+      "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager \u2013 all in one",
       "language": "Rust",
-      "url": "https://github.com/rivet-dev/agentos"
+      "url": "https://github.com/oven-sh/bun"
     },
-    "TencentCloud/TencentDB-Agent-Memory": {
-      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
-      "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents \u2014 turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
-      "language": "TypeScript",
-      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory"
+    "swc-project/swc": {
+      "category": "Web & App Frameworks",
+      "description": "Rust-based platform for the Web",
+      "language": "Rust",
+      "url": "https://github.com/swc-project/swc"
     },
-    "topoteretes/cognee": {
-      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
-      "description": "Cognee: AI Memory for Agents",
-      "language": "Python",
-      "url": "https://github.com/topoteretes/cognee"
+    "tauri-apps/tauri": {
+      "category": "Web & App Frameworks",
+      "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
+      "language": "Rust",
+      "url": "https://github.com/tauri-apps/tauri"
     },
-    "volcengine/OpenViking": {
-      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
-      "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
-      "language": "Python",
-      "url": "https://github.com/volcengine/OpenViking"
+    "tokio-rs/topcoat": {
+      "category": "Web & App Frameworks",
+      "description": "A batteries-included framework for building web apps",
+      "language": "Rust",
+      "url": "https://github.com/tokio-rs/topcoat"
+    },
+    "vercel/next.js": {
+      "category": "Web & App Frameworks",
+      "description": "The React Framework",
+      "language": "JavaScript",
+      "url": "https://github.com/vercel/next.js"
     },
     "adafruit/Adafruit_CAD_Parts": {
       "category": "Hardware, Embedded & Robotics",
@@ -2001,11 +1863,23 @@
       "language": "Rust",
       "url": "https://github.com/pollen-robotics/microduck"
     },
+    "RibShark/OmniDrive": {
+      "category": "Hardware, Embedded & Robotics",
+      "description": "",
+      "language": "Assembly",
+      "url": "https://github.com/RibShark/OmniDrive"
+    },
     "riscv-software-src/riscv-tests": {
       "category": "Hardware, Embedded & Robotics",
       "description": "",
       "language": "Assembly",
       "url": "https://github.com/riscv-software-src/riscv-tests"
+    },
+    "Robbyant/lingbot-map": {
+      "category": "Hardware, Embedded & Robotics",
+      "description": "[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
+      "language": "Python",
+      "url": "https://github.com/Robbyant/lingbot-map"
     },
     "ros-navigation/navigation2": {
       "category": "Hardware, Embedded & Robotics",
@@ -2025,77 +1899,263 @@
       "language": "C++",
       "url": "https://github.com/simdjson/simdjson"
     },
-    "CloakHQ/CloakBrowser": {
-      "category": "Security, Pentest & OSINT",
-      "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
-      "language": "Python",
-      "url": "https://github.com/CloakHQ/CloakBrowser"
+    "actions/runner-images": {
+      "category": "DevOps, Backend & Auth",
+      "description": "GitHub Actions runner images",
+      "language": "PowerShell",
+      "url": "https://github.com/actions/runner-images"
     },
-    "HunxByts/GhostTrack": {
-      "category": "Security, Pentest & OSINT",
-      "description": "Useful tool to track location or mobile number",
+    "apache/airflow": {
+      "category": "DevOps, Backend & Auth",
+      "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
       "language": "Python",
-      "url": "https://github.com/HunxByts/GhostTrack"
+      "url": "https://github.com/apache/airflow"
     },
-    "lissy93/web-check": {
-      "category": "Security, Pentest & OSINT",
-      "description": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f All-in-one OSINT tool for analysing any website",
+    "coder/coder": {
+      "category": "DevOps, Backend & Auth",
+      "description": "Secure environments for developers and their agents",
+      "language": "Go",
+      "url": "https://github.com/coder/coder"
+    },
+    "firecrawl/firecrawl": {
+      "category": "DevOps, Backend & Auth",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "url": "https://github.com/lissy93/web-check"
+      "url": "https://github.com/firecrawl/firecrawl"
     },
-    "logto-io/logto": {
-      "category": "Security, Pentest & OSINT",
-      "description": "\ud83e\uddd1\u200d\ud83d\ude80 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
+    "getsentry/sentry": {
+      "category": "DevOps, Backend & Auth",
+      "description": "Developer-first error tracking and performance monitoring",
+      "language": "Python",
+      "url": "https://github.com/getsentry/sentry"
+    },
+    "hashicorp/terraform": {
+      "category": "DevOps, Backend & Auth",
+      "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
+      "language": "Go",
+      "url": "https://github.com/hashicorp/terraform"
+    },
+    "nginx/nginx": {
+      "category": "DevOps, Backend & Auth",
+      "description": "The official NGINX Open Source repository.",
+      "language": "C",
+      "url": "https://github.com/nginx/nginx"
+    },
+    "oblien/openship": {
+      "category": "DevOps, Backend & Auth",
+      "description": "Self-hosted deployment platform",
       "language": "TypeScript",
-      "url": "https://github.com/logto-io/logto"
+      "url": "https://github.com/oblien/openship"
     },
-    "Mebus/cupp": {
-      "category": "Security, Pentest & OSINT",
-      "description": "Common User Passwords Profiler (CUPP)",
+    "openbao/openbao": {
+      "category": "DevOps, Backend & Auth",
+      "description": "OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys.",
+      "language": "Go",
+      "url": "https://github.com/openbao/openbao"
+    },
+    "pocketbase/pocketbase": {
+      "category": "DevOps, Backend & Auth",
+      "description": "Open Source realtime backend in 1 file",
+      "language": "Go",
+      "url": "https://github.com/pocketbase/pocketbase"
+    },
+    "supabase/supabase": {
+      "category": "DevOps, Backend & Auth",
+      "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+      "language": "TypeScript",
+      "url": "https://github.com/supabase/supabase"
+    },
+    "Tracer-Cloud/opensre": {
+      "category": "DevOps, Backend & Auth",
+      "description": "The open-source agent for CI/CD reliability.",
       "language": "Python",
-      "url": "https://github.com/Mebus/cupp"
-    },
-    "megadose/holehe": {
-      "category": "Security, Pentest & OSINT",
-      "description": "holehe allows you to check if the mail is used on different sites like twitter, instagram and will retrieve information on sites with the forgotten password function.",
-      "language": "Python",
-      "url": "https://github.com/megadose/holehe"
-    },
-    "sherlock-project/sherlock": {
-      "category": "Security, Pentest & OSINT",
-      "description": "Hunt down social media accounts by username across social networks",
-      "language": "Python",
-      "url": "https://github.com/sherlock-project/sherlock"
-    },
-    "soxoj/maigret": {
-      "category": "Security, Pentest & OSINT",
-      "description": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f Collect a dossier on a person by username from 6K websites",
-      "language": "Python",
-      "url": "https://github.com/soxoj/maigret"
-    },
-    "techchipnet/CamPhish": {
-      "category": "Security, Pentest & OSINT",
-      "description": "Grab cam shots & GPS location from target's phone front camera or PC webcam just sending a link.",
-      "language": "HTML",
-      "url": "https://github.com/techchipnet/CamPhish"
-    },
-    "usestrix/strix": {
-      "category": "Security, Pentest & OSINT",
-      "description": "Open-source AI penetration testing tool to find and fix your app\u2019s vulnerabilities.",
-      "language": "Python",
-      "url": "https://github.com/usestrix/strix"
-    },
-    "vxunderground/MalwareSourceCode": {
-      "category": "Security, Pentest & OSINT",
-      "description": "Collection of malware source code for a variety of platforms in an array of different programming languages.",
-      "language": "Assembly",
-      "url": "https://github.com/vxunderground/MalwareSourceCode"
+      "url": "https://github.com/Tracer-Cloud/opensre"
     },
     "altic-dev/FluidVoice": {
-      "category": "AI Voice & Speech",
+      "category": "LLM Serving & Local Inference",
       "description": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more",
       "language": "Swift",
       "url": "https://github.com/altic-dev/FluidVoice"
+    },
+    "cactus-compute/cactus": {
+      "category": "LLM Serving & Local Inference",
+      "description": "Sub-50mb agentic, voice and vision intelligence for consumer devices.",
+      "language": "Python",
+      "url": "https://github.com/cactus-compute/cactus"
+    },
+    "Crosstalk-Solutions/project-nomad": {
+      "category": "LLM Serving & Local Inference",
+      "description": "Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own with no internet required.",
+      "language": "TypeScript",
+      "url": "https://github.com/Crosstalk-Solutions/project-nomad"
+    },
+    "JustVugg/colibri": {
+      "category": "LLM Serving & Local Inference",
+      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
+      "language": "C",
+      "url": "https://github.com/JustVugg/colibri"
+    },
+    "lemonade-sdk/lemonade": {
+      "category": "LLM Serving & Local Inference",
+      "description": "Lemonade helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs. Join our discord: https://discord.gg/5xXzkMu8Zk",
+      "language": "C++",
+      "url": "https://github.com/lemonade-sdk/lemonade"
+    },
+    "lyogavin/airllm": {
+      "category": "LLM Serving & Local Inference",
+      "description": "AirLLM 2.8T LLM inference with single 4GB GPU",
+      "language": "Jupyter Notebook",
+      "url": "https://github.com/lyogavin/airllm"
+    },
+    "magnitudedev/magnitude": {
+      "category": "LLM Serving & Local Inference",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "url": "https://github.com/magnitudedev/magnitude"
+    },
+    "microsoft/BitNet": {
+      "category": "LLM Serving & Local Inference",
+      "description": "Official inference framework for 1-bit LLMs",
+      "language": "C++",
+      "url": "https://github.com/microsoft/BitNet"
+    },
+    "modular/modular": {
+      "category": "LLM Serving & Local Inference",
+      "description": "The Modular Platform (includes MAX & Mojo)",
+      "language": "Mojo",
+      "url": "https://github.com/modular/modular"
+    },
+    "onyx-dot-app/onyx": {
+      "category": "LLM Serving & Local Inference",
+      "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
+      "language": "Python",
+      "url": "https://github.com/onyx-dot-app/onyx"
+    },
+    "openvinotoolkit/openvino": {
+      "category": "LLM Serving & Local Inference",
+      "description": "OpenVINO\u2122 is an open source toolkit for optimizing and deploying AI inference",
+      "language": "C++",
+      "url": "https://github.com/openvinotoolkit/openvino"
+    },
+    "Osmantic/ODS": {
+      "category": "LLM Serving & Local Inference",
+      "description": "Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows",
+      "language": "Python",
+      "url": "https://github.com/Osmantic/ODS"
+    },
+    "ai-super-dev/AI-Chatbot": {
+      "category": "AI Chat, Notebooks & Knowledge Apps",
+      "description": "",
+      "language": "Jupyter Notebook",
+      "url": "https://github.com/ai-super-dev/AI-Chatbot"
+    },
+    "asgeirtj/system_prompts_leaks": {
+      "category": "AI Chat, Notebooks & Knowledge Apps",
+      "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
+      "language": "JavaScript",
+      "url": "https://github.com/asgeirtj/system_prompts_leaks"
+    },
+    "different-ai/openwork": {
+      "category": "AI Chat, Notebooks & Knowledge Apps",
+      "description": "The open-source alternative to Anthropic Work Suite (Claude Cowork, Duet, Claude Tag)",
+      "language": "TypeScript",
+      "url": "https://github.com/different-ai/openwork"
+    },
+    "fastrepl/anarlog": {
+      "category": "AI Chat, Notebooks & Knowledge Apps",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "url": "https://github.com/fastrepl/anarlog"
+    },
+    "lfnovo/open-notebook": {
+      "category": "AI Chat, Notebooks & Knowledge Apps",
+      "description": "An Open Source implementation of Notebook LM with more flexibility and features",
+      "language": "TypeScript",
+      "url": "https://github.com/lfnovo/open-notebook"
+    },
+    "macro-inc/macro": {
+      "category": "AI Chat, Notebooks & Knowledge Apps",
+      "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM \u2014 @-linked together with shared AI memory.",
+      "language": "Rust",
+      "url": "https://github.com/macro-inc/macro"
+    },
+    "pingdotgg/t3code": {
+      "category": "AI Chat, Notebooks & Knowledge Apps",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "url": "https://github.com/pingdotgg/t3code"
+    },
+    "refactoringhq/tolaria": {
+      "category": "AI Chat, Notebooks & Knowledge Apps",
+      "description": "Desktop app to manage markdown knowledge bases",
+      "language": "TypeScript",
+      "url": "https://github.com/refactoringhq/tolaria"
+    },
+    "Tencent/WeKnora": {
+      "category": "AI Chat, Notebooks & Knowledge Apps",
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "language": "Go",
+      "url": "https://github.com/Tencent/WeKnora"
+    },
+    "toeverything/AFFiNE": {
+      "category": "AI Chat, Notebooks & Knowledge Apps",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [\u0259\u2018fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
+      "language": "TypeScript",
+      "url": "https://github.com/toeverything/AFFiNE"
+    },
+    "aseprite/aseprite": {
+      "category": "UI Kits, Icons & Design Tools",
+      "description": "Animated sprite editor & pixel art tool (Windows, macOS, Linux)",
+      "language": "C++",
+      "url": "https://github.com/aseprite/aseprite"
+    },
+    "longbridge/gpui-kit": {
+      "category": "UI Kits, Icons & Design Tools",
+      "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
+      "language": "Rust",
+      "url": "https://github.com/longbridge/gpui-kit"
+    },
+    "meta/astryx": {
+      "category": "UI Kits, Icons & Design Tools",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "url": "https://github.com/meta/astryx"
+    },
+    "microsoft/fluentui-system-icons": {
+      "category": "UI Kits, Icons & Design Tools",
+      "description": "Fluent System Icons are a collection of familiar, friendly and modern icons from Microsoft.",
+      "language": "HTML",
+      "url": "https://github.com/microsoft/fluentui-system-icons"
+    },
+    "ocornut/imgui": {
+      "category": "UI Kits, Icons & Design Tools",
+      "description": "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies",
+      "language": "C++",
+      "url": "https://github.com/ocornut/imgui"
+    },
+    "penpot/penpot": {
+      "category": "UI Kits, Icons & Design Tools",
+      "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
+      "language": "Clojure",
+      "url": "https://github.com/penpot/penpot"
+    },
+    "tabler/tabler": {
+      "category": "UI Kits, Icons & Design Tools",
+      "description": "Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 7000+ icons, dark mode, RTL.",
+      "language": "TypeScript",
+      "url": "https://github.com/tabler/tabler"
+    },
+    "uiverse-io/galaxy": {
+      "category": "UI Kits, Icons & Design Tools",
+      "description": "The largest Open-Source UI Library! Community-made and free to use. Made with either CSS or Tailwind.",
+      "language": "HTML",
+      "url": "https://github.com/uiverse-io/galaxy"
+    },
+    "wxWidgets/wxWidgets": {
+      "category": "UI Kits, Icons & Design Tools",
+      "description": "Cross-Platform C++ GUI Library",
+      "language": "C++",
+      "url": "https://github.com/wxWidgets/wxWidgets"
     },
     "cjpais/Handy": {
       "category": "AI Voice & Speech",
@@ -2145,149 +2205,11 @@
       "language": "Python",
       "url": "https://github.com/OpenMontageInc/OpenMontage"
     },
-    "bigskysoftware/htmx": {
-      "category": "Web & App Frameworks",
-      "description": "</> htmx - high power tools for HTML",
-      "language": "JavaScript",
-      "url": "https://github.com/bigskysoftware/htmx"
-    },
-    "DioxusLabs/dioxus": {
-      "category": "Web & App Frameworks",
-      "description": "Fullstack app framework for web, desktop, and mobile.",
-      "language": "Rust",
-      "url": "https://github.com/DioxusLabs/dioxus"
-    },
-    "django/django": {
-      "category": "Web & App Frameworks",
-      "description": "The Web framework for perfectionists with deadlines.",
-      "language": "Python",
-      "url": "https://github.com/django/django"
-    },
-    "flutter/flutter": {
-      "category": "Web & App Frameworks",
-      "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
-      "language": "Dart",
-      "url": "https://github.com/flutter/flutter"
-    },
-    "gofiber/fiber": {
-      "category": "Web & App Frameworks",
-      "description": "\u26a1\ufe0f Express inspired web framework written in Go",
-      "language": "Go",
-      "url": "https://github.com/gofiber/fiber"
-    },
-    "oven-sh/bun": {
-      "category": "Web & App Frameworks",
-      "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager \u2013 all in one",
-      "language": "Rust",
-      "url": "https://github.com/oven-sh/bun"
-    },
-    "swc-project/swc": {
-      "category": "Web & App Frameworks",
-      "description": "Rust-based platform for the Web",
-      "language": "Rust",
-      "url": "https://github.com/swc-project/swc"
-    },
-    "tauri-apps/tauri": {
-      "category": "Web & App Frameworks",
-      "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
-      "language": "Rust",
-      "url": "https://github.com/tauri-apps/tauri"
-    },
-    "vercel/next.js": {
-      "category": "Web & App Frameworks",
-      "description": "The React Framework",
-      "language": "JavaScript",
-      "url": "https://github.com/vercel/next.js"
-    },
-    "ai-super-dev/AI-Chatbot": {
-      "category": "AI Chat, Notebooks & Knowledge Apps",
-      "description": "",
-      "language": "Jupyter Notebook",
-      "url": "https://github.com/ai-super-dev/AI-Chatbot"
-    },
-    "asgeirtj/system_prompts_leaks": {
-      "category": "AI Chat, Notebooks & Knowledge Apps",
-      "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
-      "language": "JavaScript",
-      "url": "https://github.com/asgeirtj/system_prompts_leaks"
-    },
-    "different-ai/openwork": {
-      "category": "AI Chat, Notebooks & Knowledge Apps",
-      "description": "The open-source alternative to Anthropic Work Suite (Claude Cowork, Duet, Claude Tag)",
-      "language": "TypeScript",
-      "url": "https://github.com/different-ai/openwork"
-    },
-    "lfnovo/open-notebook": {
-      "category": "AI Chat, Notebooks & Knowledge Apps",
-      "description": "An Open Source implementation of Notebook LM with more flexibility and features",
-      "language": "TypeScript",
-      "url": "https://github.com/lfnovo/open-notebook"
-    },
-    "macro-inc/macro": {
-      "category": "AI Chat, Notebooks & Knowledge Apps",
-      "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM \u2014 @-linked together with shared AI memory.",
-      "language": "Rust",
-      "url": "https://github.com/macro-inc/macro"
-    },
-    "pingdotgg/t3code": {
-      "category": "AI Chat, Notebooks & Knowledge Apps",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "language": "TypeScript",
-      "url": "https://github.com/pingdotgg/t3code"
-    },
-    "refactoringhq/tolaria": {
-      "category": "AI Chat, Notebooks & Knowledge Apps",
-      "description": "Desktop app to manage markdown knowledge bases",
-      "language": "TypeScript",
-      "url": "https://github.com/refactoringhq/tolaria"
-    },
-    "Tencent/WeKnora": {
-      "category": "AI Chat, Notebooks & Knowledge Apps",
-      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
-      "language": "Go",
-      "url": "https://github.com/Tencent/WeKnora"
-    },
-    "boykopovar/AnyPS5": {
-      "category": "Emulators & Homebrew",
-      "description": "Tool for automatic PS5 executables porting to Linux and Windows",
-      "language": "C++",
-      "url": "https://github.com/boykopovar/AnyPS5"
-    },
-    "cemu-project/Cemu": {
-      "category": "Emulators & Homebrew",
-      "description": "Cemu - Wii U emulator",
-      "language": "C++",
-      "url": "https://github.com/cemu-project/Cemu"
-    },
-    "cemu-project/cemu_graphic_packs": {
-      "category": "Emulators & Homebrew",
-      "description": "Community Graphic Packs for Cemu",
-      "language": "Assembly",
-      "url": "https://github.com/cemu-project/cemu_graphic_packs"
-    },
-    "cemu-project/WiiU-BenchmarkTool": {
-      "category": "Emulators & Homebrew",
-      "description": "Homebrew tool to benchmark Wii U CPU",
+    "armory3d/armory": {
+      "category": "Games & Game Dev",
+      "description": "3D Graphics Creation Tools",
       "language": "C",
-      "url": "https://github.com/cemu-project/WiiU-BenchmarkTool"
-    },
-    "InoriRus/Kyty": {
-      "category": "Emulators & Homebrew",
-      "description": "PS4 & PS5 emulator",
-      "language": "C++",
-      "url": "https://github.com/InoriRus/Kyty"
-    },
-    "Rangi42/polishedcrystal": {
-      "category": "Emulators & Homebrew",
-      "description": "An upgrade to Pok\u00e9mon Crystal. Brings features and content up to date, and adds some original content.",
-      "language": "Assembly",
-      "url": "https://github.com/Rangi42/polishedcrystal"
-    },
-    "shadps4-emu/shadPS4": {
-      "category": "Emulators & Homebrew",
-      "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
-      "language": "C++",
-      "url": "https://github.com/shadps4-emu/shadPS4"
+      "url": "https://github.com/armory3d/armory"
     },
     "horizon-rust/horizon": {
       "category": "Games & Game Dev",
@@ -2367,53 +2289,59 @@
       "language": "Python",
       "url": "https://github.com/meta-llama/llama3"
     },
+    "p-e-w/heretic": {
+      "category": "LLM Training & Models",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "url": "https://github.com/p-e-w/heretic"
+    },
     "unslothai/unsloth": {
       "category": "LLM Training & Models",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "url": "https://github.com/unslothai/unsloth"
     },
-    "aseprite/aseprite": {
-      "category": "UI Kits, Icons & Design Tools",
-      "description": "Animated sprite editor & pixel art tool (Windows, macOS, Linux)",
+    "boykopovar/AnyPS5": {
+      "category": "Emulators & Homebrew",
+      "description": "Tool for automatic PS5 executables porting to Linux and Windows",
       "language": "C++",
-      "url": "https://github.com/aseprite/aseprite"
+      "url": "https://github.com/boykopovar/AnyPS5"
     },
-    "microsoft/fluentui-system-icons": {
-      "category": "UI Kits, Icons & Design Tools",
-      "description": "Fluent System Icons are a collection of familiar, friendly and modern icons from Microsoft.",
-      "language": "HTML",
-      "url": "https://github.com/microsoft/fluentui-system-icons"
-    },
-    "ocornut/imgui": {
-      "category": "UI Kits, Icons & Design Tools",
-      "description": "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies",
+    "cemu-project/Cemu": {
+      "category": "Emulators & Homebrew",
+      "description": "Cemu - Wii U emulator",
       "language": "C++",
-      "url": "https://github.com/ocornut/imgui"
+      "url": "https://github.com/cemu-project/Cemu"
     },
-    "penpot/penpot": {
-      "category": "UI Kits, Icons & Design Tools",
-      "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
-      "language": "Clojure",
-      "url": "https://github.com/penpot/penpot"
+    "cemu-project/cemu_graphic_packs": {
+      "category": "Emulators & Homebrew",
+      "description": "Community Graphic Packs for Cemu",
+      "language": "Assembly",
+      "url": "https://github.com/cemu-project/cemu_graphic_packs"
     },
-    "tabler/tabler": {
-      "category": "UI Kits, Icons & Design Tools",
-      "description": "Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 7000+ icons, dark mode, RTL.",
-      "language": "TypeScript",
-      "url": "https://github.com/tabler/tabler"
+    "cemu-project/WiiU-BenchmarkTool": {
+      "category": "Emulators & Homebrew",
+      "description": "Homebrew tool to benchmark Wii U CPU",
+      "language": "C",
+      "url": "https://github.com/cemu-project/WiiU-BenchmarkTool"
     },
-    "uiverse-io/galaxy": {
-      "category": "UI Kits, Icons & Design Tools",
-      "description": "The largest Open-Source UI Library! Community-made and free to use. Made with either CSS or Tailwind.",
-      "language": "HTML",
-      "url": "https://github.com/uiverse-io/galaxy"
-    },
-    "wxWidgets/wxWidgets": {
-      "category": "UI Kits, Icons & Design Tools",
-      "description": "Cross-Platform C++ GUI Library",
+    "InoriRus/Kyty": {
+      "category": "Emulators & Homebrew",
+      "description": "PS4 & PS5 emulator",
       "language": "C++",
-      "url": "https://github.com/wxWidgets/wxWidgets"
+      "url": "https://github.com/InoriRus/Kyty"
+    },
+    "Rangi42/polishedcrystal": {
+      "category": "Emulators & Homebrew",
+      "description": "An upgrade to Pok\u00e9mon Crystal. Brings features and content up to date, and adds some original content.",
+      "language": "Assembly",
+      "url": "https://github.com/Rangi42/polishedcrystal"
+    },
+    "shadps4-emu/shadPS4": {
+      "category": "Emulators & Homebrew",
+      "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
+      "language": "C++",
+      "url": "https://github.com/shadps4-emu/shadPS4"
     },
     "apple/swift-crypto": {
       "category": "Systems Libraries",
@@ -2426,6 +2354,12 @@
       "description": "A library for calling C functions from Go without Cgo",
       "language": "Assembly",
       "url": "https://github.com/ebitengine/purego"
+    },
+    "fmtlib/fmt": {
+      "category": "Systems Libraries",
+      "description": "A modern formatting library",
+      "language": "C++",
+      "url": "https://github.com/fmtlib/fmt"
     },
     "gabime/spdlog": {
       "category": "Systems Libraries",
@@ -2451,35 +2385,167 @@
       "language": "TypeScript",
       "url": "https://github.com/Kong/insomnia"
     },
-    "coder/coder": {
-      "category": "DevOps, Backend & Auth",
-      "description": "Secure environments for developers and their agents",
-      "language": "Go",
-      "url": "https://github.com/coder/coder"
+    "BerriAI/litellm": {
+      "category": "LLM Gateways & Routing",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "language": "Python",
+      "url": "https://github.com/BerriAI/litellm"
     },
-    "firecrawl/firecrawl": {
-      "category": "DevOps, Backend & Auth",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "cheaper-inference/OmniRoute": {
+      "category": "LLM Gateways & Routing",
+      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "language": "TypeScript",
-      "url": "https://github.com/firecrawl/firecrawl"
+      "url": "https://github.com/cheaper-inference/OmniRoute"
     },
-    "hashicorp/terraform": {
-      "category": "DevOps, Backend & Auth",
-      "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
+    "maximhq/bifrost": {
+      "category": "LLM Gateways & Routing",
+      "description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200\u00b5s of overhead at 5k RPS.",
       "language": "Go",
-      "url": "https://github.com/hashicorp/terraform"
+      "url": "https://github.com/maximhq/bifrost"
     },
-    "oblien/openship": {
-      "category": "DevOps, Backend & Auth",
-      "description": "Self-hosted deployment platform",
+    "NVIDIA-NeMo/Switchyard": {
+      "category": "LLM Gateways & Routing",
+      "description": "Switchyard lets LLM applications route traffic across models and providers while preserving native OpenAI and Anthropic API compatibility - enabling flexible model selection, benchmarking, and cost/performance optimization.",
+      "language": "Rust",
+      "url": "https://github.com/NVIDIA-NeMo/Switchyard"
+    },
+    "tashfeenahmed/freellmapi": {
+      "category": "LLM Gateways & Routing",
+      "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
       "language": "TypeScript",
-      "url": "https://github.com/oblien/openship"
+      "url": "https://github.com/tashfeenahmed/freellmapi"
     },
-    "pocketbase/pocketbase": {
-      "category": "DevOps, Backend & Auth",
-      "description": "Open Source realtime backend in 1 file",
+    "yetone/magpie": {
+      "category": "LLM Gateways & Routing",
+      "description": "Pool every plan you pay for \u2014 Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more \u2014 and use them in any agent: Claude Code, Codex, Claude Desktop\u2026 When one runs out, the next takes over.",
       "language": "Go",
-      "url": "https://github.com/pocketbase/pocketbase"
+      "url": "https://github.com/yetone/magpie"
+    },
+    "nautechsystems/nautilus_trader": {
+      "category": "Trading & Finance (AI)",
+      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
+      "language": "Rust",
+      "url": "https://github.com/nautechsystems/nautilus_trader"
+    },
+    "Open-Dev-Society/OpenStock": {
+      "category": "Trading & Finance (AI)",
+      "description": "OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company insights \u2014 built openly, for everyone, forever free.",
+      "language": "TypeScript",
+      "url": "https://github.com/Open-Dev-Society/OpenStock"
+    },
+    "TauricResearch/TradingAgents": {
+      "category": "Trading & Finance (AI)",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "url": "https://github.com/TauricResearch/TradingAgents"
+    },
+    "vnpy/vnpy": {
+      "category": "Trading & Finance (AI)",
+      "description": "\u57fa\u4e8ePython\u7684\u5f00\u6e90\u91cf\u5316\u4ea4\u6613\u5e73\u53f0\u5f00\u53d1\u6846\u67b6",
+      "language": "Python",
+      "url": "https://github.com/vnpy/vnpy"
+    },
+    "we-promise/sure": {
+      "category": "Trading & Finance (AI)",
+      "description": "The personal finance app for everyone (by everyone)",
+      "language": "Ruby",
+      "url": "https://github.com/we-promise/sure"
+    },
+    "ZhuLinsen/daily_stock_analysis": {
+      "category": "Trading & Finance (AI)",
+      "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "language": "Python",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
+    },
+    "bradautomates/claude-video": {
+      "category": "AI Video & Media",
+      "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
+      "language": "Python",
+      "url": "https://github.com/bradautomates/claude-video"
+    },
+    "Comfy-Org/ComfyUI": {
+      "category": "AI Video & Media",
+      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "language": "Python",
+      "url": "https://github.com/Comfy-Org/ComfyUI"
+    },
+    "meituan-longcat/LongCat-Video": {
+      "category": "AI Video & Media",
+      "description": "",
+      "language": "Python",
+      "url": "https://github.com/meituan-longcat/LongCat-Video"
+    },
+    "nonggde/Ai-video-production": {
+      "category": "AI Video & Media",
+      "description": "Ai video production model",
+      "language": null,
+      "url": "https://github.com/nonggde/Ai-video-production"
+    },
+    "storytold/artcraft": {
+      "category": "AI Video & Media",
+      "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
+      "language": "Rust",
+      "url": "https://github.com/storytold/artcraft"
+    },
+    "D4Vinci/Scrapling": {
+      "category": "Browser Automation & Scraping",
+      "description": "\ud83d\udd77\ufe0f The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+      "language": "Python",
+      "url": "https://github.com/D4Vinci/Scrapling"
+    },
+    "daijro/camoucat": {
+      "category": "Browser Automation & Scraping",
+      "description": "\ud83d\udc31 Anti-detect browser based on Mozilla's Firefox",
+      "language": "C",
+      "url": "https://github.com/daijro/camoucat"
+    },
+    "lightpanda-io/browser": {
+      "category": "Browser Automation & Scraping",
+      "description": "Lightpanda: the headless browser designed for AI and automation",
+      "language": "Zig",
+      "url": "https://github.com/lightpanda-io/browser"
+    },
+    "puppeteer/puppeteer": {
+      "category": "Browser Automation & Scraping",
+      "description": "JavaScript API for Chrome and Firefox",
+      "language": "TypeScript",
+      "url": "https://github.com/puppeteer/puppeteer"
+    },
+    "vercel-labs/agent-browser": {
+      "category": "Browser Automation & Scraping",
+      "description": "Browser automation CLI for AI agents",
+      "language": "Rust",
+      "url": "https://github.com/vercel-labs/agent-browser"
+    },
+    "docling-project/docling": {
+      "category": "LLM / RAG Data Tooling",
+      "description": "Get your documents ready for gen AI",
+      "language": "Python",
+      "url": "https://github.com/docling-project/docling"
+    },
+    "dottxt-ai/outlines": {
+      "category": "LLM / RAG Data Tooling",
+      "description": "Structured Outputs",
+      "language": "Python",
+      "url": "https://github.com/dottxt-ai/outlines"
+    },
+    "microsoft/markitdown": {
+      "category": "LLM / RAG Data Tooling",
+      "description": "Python tool for converting files and office documents to Markdown.",
+      "language": "Python",
+      "url": "https://github.com/microsoft/markitdown"
+    },
+    "run-llama/liteparse": {
+      "category": "LLM / RAG Data Tooling",
+      "description": "A fast, helpful, and open-source document parser",
+      "language": "Rust",
+      "url": "https://github.com/run-llama/liteparse"
+    },
+    "VectifyAI/PageIndex": {
+      "category": "LLM / RAG Data Tooling",
+      "description": "\ud83d\udcd1 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+      "language": "Python",
+      "url": "https://github.com/VectifyAI/PageIndex"
     },
     "66HEX/frame": {
       "category": "Media Downloaders & Streaming",
@@ -2511,6 +2577,36 @@
       "language": "Python",
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
     },
+    "fujiapple852/trippy": {
+      "category": "Networking & File Transfer",
+      "description": "A network diagnostic tool ",
+      "language": "Rust",
+      "url": "https://github.com/fujiapple852/trippy"
+    },
+    "n0-computer/iroh": {
+      "category": "Networking & File Transfer",
+      "description": "IP addresses break, dial keys instead. A library that adds QUIC + NAT Traversal to your apps.",
+      "language": "Rust",
+      "url": "https://github.com/n0-computer/iroh"
+    },
+    "p1neappleXpress/OpenFlux": {
+      "category": "Networking & File Transfer",
+      "description": "Network stack research tool. TCP tunnel with pluggable transports.",
+      "language": "Go",
+      "url": "https://github.com/p1neappleXpress/OpenFlux"
+    },
+    "schollz/croc": {
+      "category": "Networking & File Transfer",
+      "description": "Easily and securely send things from one computer to another :crocodile: :package:",
+      "language": "Go",
+      "url": "https://github.com/schollz/croc"
+    },
+    "tailscale/tailscale": {
+      "category": "Networking & File Transfer",
+      "description": "The easiest, most secure way to use WireGuard and 2FA.",
+      "language": "Go",
+      "url": "https://github.com/tailscale/tailscale"
+    },
     "hyprwm/Hyprland": {
       "category": "Operating Systems & Kernels",
       "description": "Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.",
@@ -2541,6 +2637,36 @@
       "language": "C",
       "url": "https://github.com/torvalds/linux"
     },
+    "holzschu/ios_system": {
+      "category": "iOS & Mobile Dev",
+      "description": "Drop-in replacement for system() in iOS programs",
+      "language": "C",
+      "url": "https://github.com/holzschu/ios_system"
+    },
+    "Lakr233/vphone-cli": {
+      "category": "iOS & Mobile Dev",
+      "description": "Run a virtual iPhone on an Apple Silicon Mac.",
+      "language": "Swift",
+      "url": "https://github.com/Lakr233/vphone-cli"
+    },
+    "majd/ipatool": {
+      "category": "iOS & Mobile Dev",
+      "description": "Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps on the App Store, and download .ipa or macOS .pkg app packages.",
+      "language": "Go",
+      "url": "https://github.com/majd/ipatool"
+    },
+    "nab138/iloader": {
+      "category": "iOS & Mobile Dev",
+      "description": "User friendly sideloader",
+      "language": "TypeScript",
+      "url": "https://github.com/nab138/iloader"
+    },
+    "pookjw/HermesEnabler": {
+      "category": "iOS & Mobile Dev",
+      "description": "Enable Herm\u00e8s Watch Faces on any Apple Watch devices",
+      "language": "Objective-C",
+      "url": "https://github.com/pookjw/HermesEnabler"
+    },
     "ai-job-search-dev/ai-job-search": {
       "category": "AI Domain Apps (Jobs / SEO / Intel)",
       "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
@@ -2564,30 +2690,6 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "url": "https://github.com/koala73/worldmonitor"
-    },
-    "D4Vinci/Scrapling": {
-      "category": "Browser Automation & Scraping",
-      "description": "\ud83d\udd77\ufe0f The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-      "language": "Python",
-      "url": "https://github.com/D4Vinci/Scrapling"
-    },
-    "daijro/camoucat": {
-      "category": "Browser Automation & Scraping",
-      "description": "\ud83d\udc31 Anti-detect browser based on Mozilla's Firefox",
-      "language": "C",
-      "url": "https://github.com/daijro/camoucat"
-    },
-    "lightpanda-io/browser": {
-      "category": "Browser Automation & Scraping",
-      "description": "Lightpanda: the headless browser designed for AI and automation",
-      "language": "Zig",
-      "url": "https://github.com/lightpanda-io/browser"
-    },
-    "puppeteer/puppeteer": {
-      "category": "Browser Automation & Scraping",
-      "description": "JavaScript API for Chrome and Firefox",
-      "language": "TypeScript",
-      "url": "https://github.com/puppeteer/puppeteer"
     },
     "apple/container": {
       "category": "Containers & Virtualization",
@@ -2613,101 +2715,41 @@
       "language": "Go",
       "url": "https://github.com/gvisor/gvisor"
     },
-    "BerriAI/litellm": {
-      "category": "LLM Gateways & Routing",
-      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+    "abi/screenshot-to-code": {
+      "category": "AI Codegen & Doc/Slide Generation",
+      "description": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)",
       "language": "Python",
-      "url": "https://github.com/BerriAI/litellm"
+      "url": "https://github.com/abi/screenshot-to-code"
     },
-    "maximhq/bifrost": {
-      "category": "LLM Gateways & Routing",
-      "description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200\u00b5s of overhead at 5k RPS.",
-      "language": "Go",
-      "url": "https://github.com/maximhq/bifrost"
+    "hugohe3/ppt-master": {
+      "category": "AI Codegen & Doc/Slide Generation",
+      "description": "AI turns documents or topics into real, native PowerPoint decks\u2014with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. \u00b7 by Hugo He",
+      "language": "Python",
+      "url": "https://github.com/hugohe3/ppt-master"
     },
-    "NVIDIA-NeMo/Switchyard": {
-      "category": "LLM Gateways & Routing",
-      "description": "Switchyard lets LLM applications route traffic across models and providers while preserving native OpenAI and Anthropic API compatibility - enabling flexible model selection, benchmarking, and cost/performance optimization.",
-      "language": "Rust",
-      "url": "https://github.com/NVIDIA-NeMo/Switchyard"
-    },
-    "tashfeenahmed/freellmapi": {
-      "category": "LLM Gateways & Routing",
-      "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+    "thesysdev/openui": {
+      "category": "AI Codegen & Doc/Slide Generation",
+      "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "url": "https://github.com/tashfeenahmed/freellmapi"
+      "url": "https://github.com/thesysdev/openui"
     },
-    "Crosstalk-Solutions/project-nomad": {
-      "category": "LLM Serving & Local Inference",
-      "description": "Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own with no internet required.",
+    "herdrdev/herdr": {
+      "category": "Agent Orchestration & Runtimes",
+      "description": "the runtime your coding agents live on",
+      "language": "Rust",
+      "url": "https://github.com/herdrdev/herdr"
+    },
+    "kunchenguid/firstmate": {
+      "category": "Agent Orchestration & Runtimes",
+      "description": "Talk to one agent. Ship with a crew.",
+      "language": "Shell",
+      "url": "https://github.com/kunchenguid/firstmate"
+    },
+    "stablyai/orca": {
+      "category": "Agent Orchestration & Runtimes",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "url": "https://github.com/Crosstalk-Solutions/project-nomad"
-    },
-    "lemonade-sdk/lemonade": {
-      "category": "LLM Serving & Local Inference",
-      "description": "Lemonade helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs. Join our discord: https://discord.gg/5xXzkMu8Zk",
-      "language": "C++",
-      "url": "https://github.com/lemonade-sdk/lemonade"
-    },
-    "onyx-dot-app/onyx": {
-      "category": "LLM Serving & Local Inference",
-      "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
-      "language": "Python",
-      "url": "https://github.com/onyx-dot-app/onyx"
-    },
-    "Osmantic/ODS": {
-      "category": "LLM Serving & Local Inference",
-      "description": "Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows",
-      "language": "Python",
-      "url": "https://github.com/Osmantic/ODS"
-    },
-    "fujiapple852/trippy": {
-      "category": "Networking & File Transfer",
-      "description": "A network diagnostic tool ",
-      "language": "Rust",
-      "url": "https://github.com/fujiapple852/trippy"
-    },
-    "n0-computer/iroh": {
-      "category": "Networking & File Transfer",
-      "description": "IP addresses break, dial keys instead. A library that adds QUIC + NAT Traversal to your apps.",
-      "language": "Rust",
-      "url": "https://github.com/n0-computer/iroh"
-    },
-    "schollz/croc": {
-      "category": "Networking & File Transfer",
-      "description": "Easily and securely send things from one computer to another :crocodile: :package:",
-      "language": "Go",
-      "url": "https://github.com/schollz/croc"
-    },
-    "tailscale/tailscale": {
-      "category": "Networking & File Transfer",
-      "description": "The easiest, most secure way to use WireGuard and 2FA.",
-      "language": "Go",
-      "url": "https://github.com/tailscale/tailscale"
-    },
-    "nautechsystems/nautilus_trader": {
-      "category": "Trading & Finance (AI)",
-      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
-      "language": "Rust",
-      "url": "https://github.com/nautechsystems/nautilus_trader"
-    },
-    "TauricResearch/TradingAgents": {
-      "category": "Trading & Finance (AI)",
-      "description": "TradingAgents: Towards Agentic Finance Research",
-      "language": "TypeScript",
-      "url": "https://github.com/TauricResearch/TradingAgents"
-    },
-    "vnpy/vnpy": {
-      "category": "Trading & Finance (AI)",
-      "description": "\u57fa\u4e8ePython\u7684\u5f00\u6e90\u91cf\u5316\u4ea4\u6613\u5e73\u53f0\u5f00\u53d1\u6846\u67b6",
-      "language": "Python",
-      "url": "https://github.com/vnpy/vnpy"
-    },
-    "ZhuLinsen/daily_stock_analysis": {
-      "category": "Trading & Finance (AI)",
-      "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "language": "Python",
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
+      "url": "https://github.com/stablyai/orca"
     },
     "drawdb-io/drawdb": {
       "category": "Databases & Data Platforms",
@@ -2727,59 +2769,23 @@
       "language": "Rust",
       "url": "https://github.com/qdrant/qdrant"
     },
-    "dottxt-ai/outlines": {
-      "category": "LLM / RAG Data Tooling",
-      "description": "Structured Outputs",
+    "huggingface/transformers": {
+      "category": "Machine Learning Frameworks",
+      "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
       "language": "Python",
-      "url": "https://github.com/dottxt-ai/outlines"
+      "url": "https://github.com/huggingface/transformers"
     },
-    "microsoft/markitdown": {
-      "category": "LLM / RAG Data Tooling",
-      "description": "Python tool for converting files and office documents to Markdown.",
+    "pytorch/pytorch": {
+      "category": "Machine Learning Frameworks",
+      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "language": "Python",
-      "url": "https://github.com/microsoft/markitdown"
+      "url": "https://github.com/pytorch/pytorch"
     },
-    "run-llama/liteparse": {
-      "category": "LLM / RAG Data Tooling",
-      "description": "A fast, helpful, and open-source document parser",
-      "language": "Rust",
-      "url": "https://github.com/run-llama/liteparse"
-    },
-    "abi/screenshot-to-code": {
-      "category": "AI Codegen & Doc/Slide Generation",
-      "description": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)",
-      "language": "Python",
-      "url": "https://github.com/abi/screenshot-to-code"
-    },
-    "hugohe3/ppt-master": {
-      "category": "AI Codegen & Doc/Slide Generation",
-      "description": "AI turns documents or topics into real, native PowerPoint decks\u2014with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. \u00b7 by Hugo He",
-      "language": "Python",
-      "url": "https://github.com/hugohe3/ppt-master"
-    },
-    "bradautomates/claude-video": {
-      "category": "AI Video & Media",
-      "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
-      "language": "Python",
-      "url": "https://github.com/bradautomates/claude-video"
-    },
-    "nonggde/Ai-video-production": {
-      "category": "AI Video & Media",
-      "description": "Ai video production model",
-      "language": null,
-      "url": "https://github.com/nonggde/Ai-video-production"
-    },
-    "herdrdev/herdr": {
-      "category": "Agent Orchestration & Runtimes",
-      "description": "the runtime your coding agents live on",
-      "language": "Rust",
-      "url": "https://github.com/herdrdev/herdr"
-    },
-    "stablyai/orca": {
-      "category": "Agent Orchestration & Runtimes",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "url": "https://github.com/stablyai/orca"
+    "tensorflow/tensorflow": {
+      "category": "Machine Learning Frameworks",
+      "description": "An Open Source Machine Learning Framework for Everyone",
+      "language": "C++",
+      "url": "https://github.com/tensorflow/tensorflow"
     },
     "block/buzz": {
       "category": "Communication & Collaboration",
@@ -2793,17 +2799,17 @@
       "language": "TypeScript",
       "url": "https://github.com/mattermost/mattermost"
     },
-    "holzschu/ios_system": {
-      "category": "iOS & Mobile Dev",
-      "description": "Drop-in replacement for system() in iOS programs",
-      "language": "C",
-      "url": "https://github.com/holzschu/ios_system"
+    "is-a-dev/register": {
+      "category": "Misc / Standalone",
+      "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
+      "language": "JavaScript",
+      "url": "https://github.com/is-a-dev/register"
     },
-    "majd/ipatool": {
-      "category": "iOS & Mobile Dev",
-      "description": "Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps on the App Store, and download .ipa or macOS .pkg app packages.",
-      "language": "Go",
-      "url": "https://github.com/majd/ipatool"
+    "xai-org/x-algorithm": {
+      "category": "Misc / Standalone",
+      "description": "Algorithm powering the For You feed on X",
+      "language": "Rust",
+      "url": "https://github.com/xai-org/x-algorithm"
     },
     "bitcoin/bitcoin": {
       "category": "Blockchain",
@@ -2816,12 +2822,6 @@
       "description": "A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.",
       "language": "TypeScript",
       "url": "https://github.com/opengeos/GeoLibre"
-    },
-    "tensorflow/tensorflow": {
-      "category": "Machine Learning Frameworks",
-      "description": "An Open Source Machine Learning Framework for Everyone",
-      "language": "C++",
-      "url": "https://github.com/tensorflow/tensorflow"
     },
     "3b1b/manim": {
       "category": "Math & Data Viz",
