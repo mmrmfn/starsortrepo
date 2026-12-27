@@ -107,13 +107,14 @@ RULES = [
         "anomalyco/opencode", "the open source coding agent", "/openclaude",
         "openinterpreter", "/jcode", "earendil-works/pi", "/pi-web",
         "prime-agent", "kimi-cli", "kimi-code", "oh-my-pi", "continuedev/continue",
-        "zoo-code", "coding agent with", "next cli agent"]),
+        "zoo-code", "coding agent with", "next cli agent", "solves github issues"]),
     ("Agent Skills", [
         "agent skill", "agent-skills", "skills for", "skill for", "skill to",
         "skill file", "skill that",
         ".agents", "claude skill", "claude-skills", "skillopt", "skillspector",
         "/skills", "awesome-claude-skills", "ui-skills", "-skill", "good taste",
-        "ai tells", "ai-generated writing", "makes your ai harness better"]),
+        "ai tells", "ai-generated writing", "makes your ai harness better",
+        "ai slop", "slop from"]),
     ("Coding-Agent Tooling & Add-ons", [
         "coding agent", "claude code plugin", "chrome devtools for", "copilot agent",
         "command guard", "dangerous git", "memory upgrade for your coding",
@@ -126,7 +127,8 @@ RULES = [
         "give your agent a computer", "operating system as a library",
         "browser for ai agents", "in-page gui agent", "memory platform for agents",
         "agent workspace", "long horizon agents", "eyes to see the",
-        "persistent", "memory for ai agents"]),
+        "persistent", "memory for ai agents", "control your phone",
+        "computer-use", "drive your ios", "devices in the cloud"]),
     ("AI Agent Frameworks & Platforms", [
         "build ai agents", "ai agent framework", "autonomous language agents",
         "manage agents at work", "chief agent operator", "multi-agent",
@@ -137,7 +139,9 @@ RULES = [
         "model endpoints", "one endpoint", "load balancer"]),
     ("LLM Serving & Local Inference", [
         "inference server", "local ai", "local llm", "foundation model for tiny",
-        "ai server", "serving optimized llms", "ai platform - ai chat", "run local"]),
+        "ai server", "serving optimized llms", "ai platform - ai chat", "run local",
+        "inference engine", "inference framework", "1-bit llm", "on-device",
+        "moe model", "deploying ai inference", "consumer devices"]),
     ("LLM Training & Models", [
         "train a", "train your llm", "training your llm", "fine-tuning", "fine tune",
         "censorship removal", "meta llama", "/olmo", "train-llm-from-scratch",
@@ -168,7 +172,8 @@ RULES = [
     ("Security, Pentest & OSINT", [
         "osint", "penetration testing", "malware", "phishing", "password",
         "collect a dossier", "webcam", "unfair advantage", "stealth chromium",
-        "all-in-one osint"]),
+        "all-in-one osint", "reverse engineering", "forensics of mobile",
+        "vulnerability scanner", "red team", "hacking agent"]),
     ("Browser Automation & Scraping", [
         "anti-detect", "bot detection", "web scraping", "scraping framework",
         "headless browser", "playwright replacement", "puppeteer",
@@ -221,7 +226,8 @@ RULES = [
     ("Developer Tools & CLI", [
         "terminal", "profiler", "profiling", "hex editor", "code formatter",
         "file manager", "api client", "shell", "microbenchmark", "tmux", "worktrees",
-        "git push", "remap"]),
+        "git push", "remap", "debugger", "code editor", "package manager",
+        "menu bar", "launcher", "library manager"]),
     ("Machine Learning Frameworks", [
         "machine learning framework"]),
     ("Learning, Courses & Awesome Lists", [
