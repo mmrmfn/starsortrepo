@@ -1,4 +1,4 @@
-# ⭐ Star categorizer
+# ⭐ Star categorizer :)
 
 Fetches **all** of a GitHub user's starred repos and sorts every one into a
 single category, producing:
