@@ -1,9 +1,10 @@
 {
   "user": "mmrmfn",
-  "generated": "2026-12-28",
-  "total": 392,
+  "generated": "2026-12-31",
+  "total": 400,
   "categories": {
     "Agent Skills": [
+      "0x0funky/agent-sprite-forge",
       "AgriciDaniel/claude-seo",
       "alibaba/open-code-review",
       "android/skills",
@@ -51,6 +52,7 @@
       "pbakaus/impeccable",
       "petergyang/no-ai-slop",
       "shanraisshan/claude-code-best-practice",
+      "shinyobjectz/raea",
       "sickn33/agentic-awesome-skills",
       "spotify/portal-ai-plugins",
       "tech-leads-club/agent-skills",
@@ -104,6 +106,7 @@
       "mobile-next/mobile-mcp",
       "n8n-io/nod",
       "nashsu/llm_wiki",
+      "NVIDIA/NOCA",
       "Panniantong/Agent-Reach",
       "phone-harness/phone-harness",
       "rivet-dev/agentos",
@@ -302,6 +305,17 @@
       "Tencent/WeKnora",
       "toeverything/AFFiNE"
     ],
+    "Games & Game Dev": [
+      "armory3d/armory",
+      "horizon-rust/horizon",
+      "jrouwe/JoltPhysics",
+      "luanti-org/luanti",
+      "MementoMartha/jep-hack",
+      "physicsdolphin/nv-uefi-unlocker",
+      "Pumpkin-MC/Pumpkin",
+      "SheerSt/pokewilds",
+      "skypjack/entt"
+    ],
     "UI Kits, Icons & Design Tools": [
       "aseprite/aseprite",
       "longbridge/gpui-kit",
@@ -322,16 +336,6 @@
       "microsoft/VibeVoice",
       "moonshine-ai/moonshine",
       "OpenMontageInc/OpenMontage"
-    ],
-    "Games & Game Dev": [
-      "armory3d/armory",
-      "horizon-rust/horizon",
-      "jrouwe/JoltPhysics",
-      "luanti-org/luanti",
-      "MementoMartha/jep-hack",
-      "Pumpkin-MC/Pumpkin",
-      "SheerSt/pokewilds",
-      "skypjack/entt"
     ],
     "LLM Training & Models": [
       "allenai/OLMo",
@@ -368,6 +372,14 @@
       "NVIDIA-NeMo/Switchyard",
       "tashfeenahmed/freellmapi",
       "yetone/magpie"
+    ],
+    "Misc / Standalone": [
+      "hatchet-dev/hatchet",
+      "is-a-dev/register",
+      "Thysrael/Horizon",
+      "togg53192-cmd/jailbreaks",
+      "Wan-Video/Wan2.2",
+      "xai-org/x-algorithm"
     ],
     "Trading & Finance (AI)": [
       "nautechsystems/nautilus_trader",
@@ -462,10 +474,6 @@
       "block/buzz",
       "mattermost/mattermost"
     ],
-    "Misc / Standalone": [
-      "is-a-dev/register",
-      "xai-org/x-algorithm"
-    ],
     "Blockchain": [
       "bitcoin/bitcoin"
     ],
@@ -477,6 +485,12 @@
     ]
   },
   "repos": {
+    "0x0funky/agent-sprite-forge": {
+      "category": "Agent Skills",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
     "AgriciDaniel/claude-seo": {
       "category": "Agent Skills",
       "description": "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data.",
@@ -759,9 +773,15 @@
       "language": "HTML",
       "url": "https://github.com/shanraisshan/claude-code-best-practice"
     },
+    "shinyobjectz/raea": {
+      "category": "Agent Skills",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "url": "https://github.com/shinyobjectz/raea"
+    },
     "sickn33/agentic-awesome-skills": {
       "category": "Agent Skills",
-      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "url": "https://github.com/sickn33/agentic-awesome-skills"
     },
@@ -1052,6 +1072,12 @@
       "description": "LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base \u2014 automatically. Instead of traditional RAG (retrieve-and-answer from scratch every time), the LLM incrementally builds and maintains a persistent wiki from your sources\u3002",
       "language": "TypeScript",
       "url": "https://github.com/nashsu/llm_wiki"
+    },
+    "NVIDIA/NOCA": {
+      "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "url": "https://github.com/NVIDIA/NOCA"
     },
     "Panniantong/Agent-Reach": {
       "category": "AI Agent Infrastructure (Memory / Compute / Web Access)",
@@ -1547,7 +1573,7 @@
     },
     "soxoj/maigret": {
       "category": "Security, Pentest & OSINT",
-      "description": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f Collect a dossier on a person by username from 6K websites",
+      "description": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f Collect a dossier on a person by username from 30K websites",
       "language": "Python",
       "url": "https://github.com/soxoj/maigret"
     },
@@ -2103,6 +2129,60 @@
       "language": "TypeScript",
       "url": "https://github.com/toeverything/AFFiNE"
     },
+    "armory3d/armory": {
+      "category": "Games & Game Dev",
+      "description": "3D Graphics Creation Tools",
+      "language": "C",
+      "url": "https://github.com/armory3d/armory"
+    },
+    "horizon-rust/horizon": {
+      "category": "Games & Game Dev",
+      "description": "Minecraft 26.4.1 rewritten in Rust.",
+      "language": "Rust",
+      "url": "https://github.com/horizon-rust/horizon"
+    },
+    "jrouwe/JoltPhysics": {
+      "category": "Games & Game Dev",
+      "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
+      "language": "C++",
+      "url": "https://github.com/jrouwe/JoltPhysics"
+    },
+    "luanti-org/luanti": {
+      "category": "Games & Game Dev",
+      "description": "Luanti (formerly Minetest) is an open source voxel game-creation platform with easy modding and game creation",
+      "language": "C++",
+      "url": "https://github.com/luanti-org/luanti"
+    },
+    "MementoMartha/jep-hack": {
+      "category": "Games & Game Dev",
+      "description": "Johto Expansion Pak (Experimental) ",
+      "language": "Assembly",
+      "url": "https://github.com/MementoMartha/jep-hack"
+    },
+    "physicsdolphin/nv-uefi-unlocker": {
+      "category": "Games & Game Dev",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+    },
+    "Pumpkin-MC/Pumpkin": {
+      "category": "Games & Game Dev",
+      "description": "Empowering everyone to host fast and efficient Minecraft servers",
+      "language": "Rust",
+      "url": "https://github.com/Pumpkin-MC/Pumpkin"
+    },
+    "SheerSt/pokewilds": {
+      "category": "Games & Game Dev",
+      "description": "PokeWilds - A Gen 2 Game/Engine using libGDX",
+      "language": "Assembly",
+      "url": "https://github.com/SheerSt/pokewilds"
+    },
+    "skypjack/entt": {
+      "category": "Games & Game Dev",
+      "description": "Gaming meets modern C++ - a fast and reliable entity component system (ECS) and much more",
+      "language": "C++",
+      "url": "https://github.com/skypjack/entt"
+    },
     "aseprite/aseprite": {
       "category": "UI Kits, Icons & Design Tools",
       "description": "Animated sprite editor & pixel art tool (Windows, macOS, Linux)",
@@ -2204,54 +2284,6 @@
       "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
       "language": "Python",
       "url": "https://github.com/OpenMontageInc/OpenMontage"
-    },
-    "armory3d/armory": {
-      "category": "Games & Game Dev",
-      "description": "3D Graphics Creation Tools",
-      "language": "C",
-      "url": "https://github.com/armory3d/armory"
-    },
-    "horizon-rust/horizon": {
-      "category": "Games & Game Dev",
-      "description": "Minecraft 26.4 rewritten in Rust.",
-      "language": "Rust",
-      "url": "https://github.com/horizon-rust/horizon"
-    },
-    "jrouwe/JoltPhysics": {
-      "category": "Games & Game Dev",
-      "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
-      "language": "C++",
-      "url": "https://github.com/jrouwe/JoltPhysics"
-    },
-    "luanti-org/luanti": {
-      "category": "Games & Game Dev",
-      "description": "Luanti (formerly Minetest) is an open source voxel game-creation platform with easy modding and game creation",
-      "language": "C++",
-      "url": "https://github.com/luanti-org/luanti"
-    },
-    "MementoMartha/jep-hack": {
-      "category": "Games & Game Dev",
-      "description": "Johto Expansion Pak (Experimental) ",
-      "language": "Assembly",
-      "url": "https://github.com/MementoMartha/jep-hack"
-    },
-    "Pumpkin-MC/Pumpkin": {
-      "category": "Games & Game Dev",
-      "description": "Empowering everyone to host fast and efficient Minecraft servers",
-      "language": "Rust",
-      "url": "https://github.com/Pumpkin-MC/Pumpkin"
-    },
-    "SheerSt/pokewilds": {
-      "category": "Games & Game Dev",
-      "description": "PokeWilds - A Gen 2 Game/Engine using libGDX",
-      "language": "Assembly",
-      "url": "https://github.com/SheerSt/pokewilds"
-    },
-    "skypjack/entt": {
-      "category": "Games & Game Dev",
-      "description": "Gaming meets modern C++ - a fast and reliable entity component system (ECS) and much more",
-      "language": "C++",
-      "url": "https://github.com/skypjack/entt"
     },
     "allenai/OLMo": {
       "category": "LLM Training & Models",
@@ -2420,6 +2452,42 @@
       "description": "Pool every plan you pay for \u2014 Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more \u2014 and use them in any agent: Claude Code, Codex, Claude Desktop\u2026 When one runs out, the next takes over.",
       "language": "Go",
       "url": "https://github.com/yetone/magpie"
+    },
+    "hatchet-dev/hatchet": {
+      "category": "Misc / Standalone",
+      "description": "\ud83e\ude93 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "url": "https://github.com/hatchet-dev/hatchet"
+    },
+    "is-a-dev/register": {
+      "category": "Misc / Standalone",
+      "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
+      "language": "JavaScript",
+      "url": "https://github.com/is-a-dev/register"
+    },
+    "Thysrael/Horizon": {
+      "category": "Misc / Standalone",
+      "description": "\ud83d\udce1 Your personal AI news radar. Less noise, more signal. | \u7528 AI \u6784\u5efa\u4f60\u4e13\u5c5e\u7684\u65b0\u95fb\u96f7\u8fbe",
+      "language": "Python",
+      "url": "https://github.com/Thysrael/Horizon"
+    },
+    "togg53192-cmd/jailbreaks": {
+      "category": "Misc / Standalone",
+      "description": "LIST OF ALL MY JAILBREAKS",
+      "language": null,
+      "url": "https://github.com/togg53192-cmd/jailbreaks"
+    },
+    "Wan-Video/Wan2.2": {
+      "category": "Misc / Standalone",
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "language": "Python",
+      "url": "https://github.com/Wan-Video/Wan2.2"
+    },
+    "xai-org/x-algorithm": {
+      "category": "Misc / Standalone",
+      "description": "Algorithm powering the For You feed on X",
+      "language": "Rust",
+      "url": "https://github.com/xai-org/x-algorithm"
     },
     "nautechsystems/nautilus_trader": {
       "category": "Trading & Finance (AI)",
@@ -2798,18 +2866,6 @@
       "description": "Mattermost is an open source platform for secure collaboration across the entire software development lifecycle..",
       "language": "TypeScript",
       "url": "https://github.com/mattermost/mattermost"
-    },
-    "is-a-dev/register": {
-      "category": "Misc / Standalone",
-      "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
-      "language": "JavaScript",
-      "url": "https://github.com/is-a-dev/register"
-    },
-    "xai-org/x-algorithm": {
-      "category": "Misc / Standalone",
-      "description": "Algorithm powering the For You feed on X",
-      "language": "Rust",
-      "url": "https://github.com/xai-org/x-algorithm"
     },
     "bitcoin/bitcoin": {
       "category": "Blockchain",
