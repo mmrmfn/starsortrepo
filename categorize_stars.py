@@ -156,7 +156,8 @@ RULES = [
         "voicebox", "vibevoice"]),
     ("AI Video & Media", [
         "video production", "edit videos", "watch any video", "ai video",
-        "downloads, extracts frames"]),
+        "downloads, extracts frames", "video generative", "video generation",
+        "diffusion model"]),
     ("AI Codegen & Doc/Slide Generation", [
         "screenshot to code", "screenshot and convert", "app generation platform",
         "powerpoint", "native powerpoint", "turns documents or topics"]),
