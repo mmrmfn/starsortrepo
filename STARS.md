@@ -12,8 +12,8 @@
 - [AI Agent Frameworks & Platforms](#ai-agent-frameworks-platforms) (14)
 - [Coding Agents](#coding-agents) (14)
 - [Web & App Frameworks](#web-app-frameworks) (14)
+- [DevOps, Backend & Auth](#devops-backend-auth) (13)
 - [Hardware, Embedded & Robotics](#hardware-embedded-robotics) (13)
-- [DevOps, Backend & Auth](#devops-backend-auth) (12)
 - [LLM Serving & Local Inference](#llm-serving-local-inference) (12)
 - [AI Chat, Notebooks & Knowledge Apps](#ai-chat-notebooks-knowledge-apps) (10)
 - [Games & Game Dev](#games-game-dev) (9)
@@ -22,23 +22,23 @@
 - [LLM Training & Models](#llm-training-models) (8)
 - [Emulators & Homebrew](#emulators-homebrew) (7)
 - [Systems Libraries](#systems-libraries) (7)
+- [AI Video & Media](#ai-video-media) (6)
 - [LLM Gateways & Routing](#llm-gateways-routing) (6)
-- [Misc / Standalone](#misc-standalone) (6)
 - [Trading & Finance (AI)](#trading-finance-ai) (6)
-- [AI Video & Media](#ai-video-media) (5)
+- [iOS & Mobile Dev](#ios-mobile-dev) (6)
+- [AI Domain Apps (Jobs / SEO / Intel)](#ai-domain-apps-jobs-seo-intel) (5)
 - [Browser Automation & Scraping](#browser-automation-scraping) (5)
 - [LLM / RAG Data Tooling](#llm-rag-data-tooling) (5)
 - [Media Downloaders & Streaming](#media-downloaders-streaming) (5)
 - [Networking & File Transfer](#networking-file-transfer) (5)
 - [Operating Systems & Kernels](#operating-systems-kernels) (5)
-- [iOS & Mobile Dev](#ios-mobile-dev) (5)
-- [AI Domain Apps (Jobs / SEO / Intel)](#ai-domain-apps-jobs-seo-intel) (4)
 - [Containers & Virtualization](#containers-virtualization) (4)
 - [AI Codegen & Doc/Slide Generation](#ai-codegen-doc-slide-generation) (3)
 - [Agent Orchestration & Runtimes](#agent-orchestration-runtimes) (3)
 - [Databases & Data Platforms](#databases-data-platforms) (3)
 - [Machine Learning Frameworks](#machine-learning-frameworks) (3)
 - [Communication & Collaboration](#communication-collaboration) (2)
+- [Misc / Standalone](#misc-standalone) (2)
 - [Blockchain](#blockchain) (1)
 - [Geospatial & Mapping](#geospatial-mapping) (1)
 - [Math & Data Viz](#math-data-viz) (1)
@@ -290,6 +290,21 @@
 - [tokio-rs/topcoat](https://github.com/tokio-rs/topcoat) — A batteries-included framework for building web apps
 - [vercel/next.js](https://github.com/vercel/next.js) — The React Framework
 
+## DevOps, Backend & Auth (13)
+- [actions/runner-images](https://github.com/actions/runner-images) — GitHub Actions runner images
+- [apache/airflow](https://github.com/apache/airflow) — Apache Airflow - A platform to programmatically author, schedule, and monitor workflows
+- [coder/coder](https://github.com/coder/coder) — Secure environments for developers and their agents
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and…
+- [getsentry/sentry](https://github.com/getsentry/sentry) — Developer-first error tracking and performance monitoring
+- [hashicorp/terraform](https://github.com/hashicorp/terraform) — Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-ava…
+- [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) — 🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+- [nginx/nginx](https://github.com/nginx/nginx) — The official NGINX Open Source repository.
+- [oblien/openship](https://github.com/oblien/openship) — Self-hosted deployment platform
+- [openbao/openbao](https://github.com/openbao/openbao) — OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates…
+- [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) — Open Source realtime backend in 1 file
+- [supabase/supabase](https://github.com/supabase/supabase) — The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile,…
+- [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) — The open-source agent for CI/CD reliability.
+
 ## Hardware, Embedded & Robotics (13)
 - [adafruit/Adafruit_CAD_Parts](https://github.com/adafruit/Adafruit_CAD_Parts) — CAD files for various boards, components and parts
 - [commaai/openpilot](https://github.com/commaai/openpilot) — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ sup…
@@ -304,20 +319,6 @@
 - [ros-navigation/navigation2](https://github.com/ros-navigation/navigation2) — ROS 2 Navigation Framework and System
 - [ruvnet/RuView](https://github.com/ruvnet/RuView) — π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence…
 - [simdjson/simdjson](https://github.com/simdjson/simdjson) — Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, Watermelo…
-
-## DevOps, Backend & Auth (12)
-- [actions/runner-images](https://github.com/actions/runner-images) — GitHub Actions runner images
-- [apache/airflow](https://github.com/apache/airflow) — Apache Airflow - A platform to programmatically author, schedule, and monitor workflows
-- [coder/coder](https://github.com/coder/coder) — Secure environments for developers and their agents
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and…
-- [getsentry/sentry](https://github.com/getsentry/sentry) — Developer-first error tracking and performance monitoring
-- [hashicorp/terraform](https://github.com/hashicorp/terraform) — Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-ava…
-- [nginx/nginx](https://github.com/nginx/nginx) — The official NGINX Open Source repository.
-- [oblien/openship](https://github.com/oblien/openship) — Self-hosted deployment platform
-- [openbao/openbao](https://github.com/openbao/openbao) — OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates…
-- [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) — Open Source realtime backend in 1 file
-- [supabase/supabase](https://github.com/supabase/supabase) — The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile,…
-- [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) — The open-source agent for CI/CD reliability.
 
 ## LLM Serving & Local Inference (12)
 - [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) — Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Win…
@@ -405,6 +406,14 @@
 - [grpc/grpc](https://github.com/grpc/grpc) — C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)
 - [Kong/insomnia](https://github.com/Kong/insomnia) — The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and …
 
+## AI Video & Media (6)
+- [bradautomates/claude-video](https://github.com/bradautomates/claude-video) — Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Cl…
+- [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) — The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest l…
+- [meituan-longcat/LongCat-Video](https://github.com/meituan-longcat/LongCat-Video)
+- [nonggde/Ai-video-production](https://github.com/nonggde/Ai-video-production) — Ai video production model
+- [storytold/artcraft](https://github.com/storytold/artcraft) — ArtCraft is an intentional crafting engine for artists, designers, and filmmakers
+- [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) — Wan: Open and Advanced Large-Scale Video Generative Models
+
 ## LLM Gateways & Routing (6)
 - [BerriAI/litellm](https://github.com/BerriAI/litellm) — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format wit…
 - [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) — ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoin…
@@ -412,14 +421,6 @@
 - [NVIDIA-NeMo/Switchyard](https://github.com/NVIDIA-NeMo/Switchyard) — Switchyard lets LLM applications route traffic across models and providers while preserving native OpenAI and …
 - [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) — 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint,…
 - [yetone/magpie](https://github.com/yetone/magpie) — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in …
-
-## Misc / Standalone (6)
-- [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) — 🪓 An orchestration engine for background tasks, AI agents, and durable workflows
-- [is-a-dev/register](https://github.com/is-a-dev/register) — Grab your own sweet-looking '.is-a.dev' subdomain.
-- [Thysrael/Horizon](https://github.com/Thysrael/Horizon) — 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
-- [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) — LIST OF ALL MY JAILBREAKS
-- [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) — Wan: Open and Advanced Large-Scale Video Generative Models
-- [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) — Algorithm powering the For You feed on X
 
 ## Trading & Finance (AI) (6)
 - [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader) — Production-grade Rust-native trading engine with deterministic event-driven architecture
@@ -429,12 +430,20 @@
 - [we-promise/sure](https://github.com/we-promise/sure) — The personal finance app for everyone (by everyone)
 - [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-s…
 
-## AI Video & Media (5)
-- [bradautomates/claude-video](https://github.com/bradautomates/claude-video) — Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Cl…
-- [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) — The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest l…
-- [meituan-longcat/LongCat-Video](https://github.com/meituan-longcat/LongCat-Video)
-- [nonggde/Ai-video-production](https://github.com/nonggde/Ai-video-production) — Ai video production model
-- [storytold/artcraft](https://github.com/storytold/artcraft) — ArtCraft is an intentional crafting engine for artists, designers, and filmmakers
+## iOS & Mobile Dev (6)
+- [holzschu/ios_system](https://github.com/holzschu/ios_system) — Drop-in replacement for system() in iOS programs
+- [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) — Run a virtual iPhone on an Apple Silicon Mac.
+- [majd/ipatool](https://github.com/majd/ipatool) — Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps on the Ap…
+- [nab138/iloader](https://github.com/nab138/iloader) — User friendly sideloader
+- [pookjw/HermesEnabler](https://github.com/pookjw/HermesEnabler) — Enable Hermès Watch Faces on any Apple Watch devices
+- [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) — LIST OF ALL MY JAILBREAKS
+
+## AI Domain Apps (Jobs / SEO / Intel) (5)
+- [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) — The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings…
+- [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) — God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial i…
+- [interviewstreet/hiring-agent](https://github.com/interviewstreet/hiring-agent) — AI agent to evaluate and score resumes.
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, s…
+- [Thysrael/Horizon](https://github.com/Thysrael/Horizon) — 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
 
 ## Browser Automation & Scraping (5)
 - [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) — 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't …
@@ -471,19 +480,6 @@
 - [tile-ai/tilelang](https://github.com/tile-ai/tilelang) — Domain-specific language designed to streamline the development of high-performance GPU/CPU/Accelerators kerne…
 - [torvalds/linux](https://github.com/torvalds/linux) — Linux kernel source tree
 
-## iOS & Mobile Dev (5)
-- [holzschu/ios_system](https://github.com/holzschu/ios_system) — Drop-in replacement for system() in iOS programs
-- [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) — Run a virtual iPhone on an Apple Silicon Mac.
-- [majd/ipatool](https://github.com/majd/ipatool) — Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps on the Ap…
-- [nab138/iloader](https://github.com/nab138/iloader) — User friendly sideloader
-- [pookjw/HermesEnabler](https://github.com/pookjw/HermesEnabler) — Enable Hermès Watch Faces on any Apple Watch devices
-
-## AI Domain Apps (Jobs / SEO / Intel) (4)
-- [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) — The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings…
-- [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) — God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial i…
-- [interviewstreet/hiring-agent](https://github.com/interviewstreet/hiring-agent) — AI agent to evaluate and score resumes.
-- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, s…
-
 ## Containers & Virtualization (4)
 - [apple/container](https://github.com/apple/container) — A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in…
 - [aquasecurity/trivy](https://github.com/aquasecurity/trivy) — Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds an…
@@ -513,6 +509,10 @@
 ## Communication & Collaboration (2)
 - [block/buzz](https://github.com/block/buzz) — A hive mind communication platform
 - [mattermost/mattermost](https://github.com/mattermost/mattermost) — Mattermost is an open source platform for secure collaboration across the entire software development lifecycl…
+
+## Misc / Standalone (2)
+- [is-a-dev/register](https://github.com/is-a-dev/register) — Grab your own sweet-looking '.is-a.dev' subdomain.
+- [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) — Algorithm powering the For You feed on X
 
 ## Blockchain (1)
 - [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) — Bitcoin Core integration/staging tree

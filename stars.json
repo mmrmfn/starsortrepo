@@ -250,6 +250,21 @@
       "tokio-rs/topcoat",
       "vercel/next.js"
     ],
+    "DevOps, Backend & Auth": [
+      "actions/runner-images",
+      "apache/airflow",
+      "coder/coder",
+      "firecrawl/firecrawl",
+      "getsentry/sentry",
+      "hashicorp/terraform",
+      "hatchet-dev/hatchet",
+      "nginx/nginx",
+      "oblien/openship",
+      "openbao/openbao",
+      "pocketbase/pocketbase",
+      "supabase/supabase",
+      "Tracer-Cloud/opensre"
+    ],
     "Hardware, Embedded & Robotics": [
       "adafruit/Adafruit_CAD_Parts",
       "commaai/openpilot",
@@ -264,20 +279,6 @@
       "ros-navigation/navigation2",
       "ruvnet/RuView",
       "simdjson/simdjson"
-    ],
-    "DevOps, Backend & Auth": [
-      "actions/runner-images",
-      "apache/airflow",
-      "coder/coder",
-      "firecrawl/firecrawl",
-      "getsentry/sentry",
-      "hashicorp/terraform",
-      "nginx/nginx",
-      "oblien/openship",
-      "openbao/openbao",
-      "pocketbase/pocketbase",
-      "supabase/supabase",
-      "Tracer-Cloud/opensre"
     ],
     "LLM Serving & Local Inference": [
       "altic-dev/FluidVoice",
@@ -365,6 +366,14 @@
       "grpc/grpc",
       "Kong/insomnia"
     ],
+    "AI Video & Media": [
+      "bradautomates/claude-video",
+      "Comfy-Org/ComfyUI",
+      "meituan-longcat/LongCat-Video",
+      "nonggde/Ai-video-production",
+      "storytold/artcraft",
+      "Wan-Video/Wan2.2"
+    ],
     "LLM Gateways & Routing": [
       "BerriAI/litellm",
       "cheaper-inference/OmniRoute",
@@ -372,14 +381,6 @@
       "NVIDIA-NeMo/Switchyard",
       "tashfeenahmed/freellmapi",
       "yetone/magpie"
-    ],
-    "Misc / Standalone": [
-      "hatchet-dev/hatchet",
-      "is-a-dev/register",
-      "Thysrael/Horizon",
-      "togg53192-cmd/jailbreaks",
-      "Wan-Video/Wan2.2",
-      "xai-org/x-algorithm"
     ],
     "Trading & Finance (AI)": [
       "nautechsystems/nautilus_trader",
@@ -389,12 +390,20 @@
       "we-promise/sure",
       "ZhuLinsen/daily_stock_analysis"
     ],
-    "AI Video & Media": [
-      "bradautomates/claude-video",
-      "Comfy-Org/ComfyUI",
-      "meituan-longcat/LongCat-Video",
-      "nonggde/Ai-video-production",
-      "storytold/artcraft"
+    "iOS & Mobile Dev": [
+      "holzschu/ios_system",
+      "Lakr233/vphone-cli",
+      "majd/ipatool",
+      "nab138/iloader",
+      "pookjw/HermesEnabler",
+      "togg53192-cmd/jailbreaks"
+    ],
+    "AI Domain Apps (Jobs / SEO / Intel)": [
+      "ai-job-search-dev/ai-job-search",
+      "bilawalsidhu/gods-eye-view",
+      "interviewstreet/hiring-agent",
+      "koala73/worldmonitor",
+      "Thysrael/Horizon"
     ],
     "Browser Automation & Scraping": [
       "D4Vinci/Scrapling",
@@ -431,19 +440,6 @@
       "tile-ai/tilelang",
       "torvalds/linux"
     ],
-    "iOS & Mobile Dev": [
-      "holzschu/ios_system",
-      "Lakr233/vphone-cli",
-      "majd/ipatool",
-      "nab138/iloader",
-      "pookjw/HermesEnabler"
-    ],
-    "AI Domain Apps (Jobs / SEO / Intel)": [
-      "ai-job-search-dev/ai-job-search",
-      "bilawalsidhu/gods-eye-view",
-      "interviewstreet/hiring-agent",
-      "koala73/worldmonitor"
-    ],
     "Containers & Virtualization": [
       "apple/container",
       "aquasecurity/trivy",
@@ -473,6 +469,10 @@
     "Communication & Collaboration": [
       "block/buzz",
       "mattermost/mattermost"
+    ],
+    "Misc / Standalone": [
+      "is-a-dev/register",
+      "xai-org/x-algorithm"
     ],
     "Blockchain": [
       "bitcoin/bitcoin"
@@ -1847,6 +1847,84 @@
       "language": "JavaScript",
       "url": "https://github.com/vercel/next.js"
     },
+    "actions/runner-images": {
+      "category": "DevOps, Backend & Auth",
+      "description": "GitHub Actions runner images",
+      "language": "PowerShell",
+      "url": "https://github.com/actions/runner-images"
+    },
+    "apache/airflow": {
+      "category": "DevOps, Backend & Auth",
+      "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+      "language": "Python",
+      "url": "https://github.com/apache/airflow"
+    },
+    "coder/coder": {
+      "category": "DevOps, Backend & Auth",
+      "description": "Secure environments for developers and their agents",
+      "language": "Go",
+      "url": "https://github.com/coder/coder"
+    },
+    "firecrawl/firecrawl": {
+      "category": "DevOps, Backend & Auth",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    "getsentry/sentry": {
+      "category": "DevOps, Backend & Auth",
+      "description": "Developer-first error tracking and performance monitoring",
+      "language": "Python",
+      "url": "https://github.com/getsentry/sentry"
+    },
+    "hashicorp/terraform": {
+      "category": "DevOps, Backend & Auth",
+      "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
+      "language": "Go",
+      "url": "https://github.com/hashicorp/terraform"
+    },
+    "hatchet-dev/hatchet": {
+      "category": "DevOps, Backend & Auth",
+      "description": "\ud83e\ude93 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "url": "https://github.com/hatchet-dev/hatchet"
+    },
+    "nginx/nginx": {
+      "category": "DevOps, Backend & Auth",
+      "description": "The official NGINX Open Source repository.",
+      "language": "C",
+      "url": "https://github.com/nginx/nginx"
+    },
+    "oblien/openship": {
+      "category": "DevOps, Backend & Auth",
+      "description": "Self-hosted deployment platform",
+      "language": "TypeScript",
+      "url": "https://github.com/oblien/openship"
+    },
+    "openbao/openbao": {
+      "category": "DevOps, Backend & Auth",
+      "description": "OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys.",
+      "language": "Go",
+      "url": "https://github.com/openbao/openbao"
+    },
+    "pocketbase/pocketbase": {
+      "category": "DevOps, Backend & Auth",
+      "description": "Open Source realtime backend in 1 file",
+      "language": "Go",
+      "url": "https://github.com/pocketbase/pocketbase"
+    },
+    "supabase/supabase": {
+      "category": "DevOps, Backend & Auth",
+      "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+      "language": "TypeScript",
+      "url": "https://github.com/supabase/supabase"
+    },
+    "Tracer-Cloud/opensre": {
+      "category": "DevOps, Backend & Auth",
+      "description": "The open-source agent for CI/CD reliability.",
+      "language": "Python",
+      "url": "https://github.com/Tracer-Cloud/opensre"
+    },
     "adafruit/Adafruit_CAD_Parts": {
       "category": "Hardware, Embedded & Robotics",
       "description": "CAD files for various boards, components and parts",
@@ -1924,78 +2002,6 @@
       "description": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
       "language": "C++",
       "url": "https://github.com/simdjson/simdjson"
-    },
-    "actions/runner-images": {
-      "category": "DevOps, Backend & Auth",
-      "description": "GitHub Actions runner images",
-      "language": "PowerShell",
-      "url": "https://github.com/actions/runner-images"
-    },
-    "apache/airflow": {
-      "category": "DevOps, Backend & Auth",
-      "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
-      "language": "Python",
-      "url": "https://github.com/apache/airflow"
-    },
-    "coder/coder": {
-      "category": "DevOps, Backend & Auth",
-      "description": "Secure environments for developers and their agents",
-      "language": "Go",
-      "url": "https://github.com/coder/coder"
-    },
-    "firecrawl/firecrawl": {
-      "category": "DevOps, Backend & Auth",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "language": "TypeScript",
-      "url": "https://github.com/firecrawl/firecrawl"
-    },
-    "getsentry/sentry": {
-      "category": "DevOps, Backend & Auth",
-      "description": "Developer-first error tracking and performance monitoring",
-      "language": "Python",
-      "url": "https://github.com/getsentry/sentry"
-    },
-    "hashicorp/terraform": {
-      "category": "DevOps, Backend & Auth",
-      "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
-      "language": "Go",
-      "url": "https://github.com/hashicorp/terraform"
-    },
-    "nginx/nginx": {
-      "category": "DevOps, Backend & Auth",
-      "description": "The official NGINX Open Source repository.",
-      "language": "C",
-      "url": "https://github.com/nginx/nginx"
-    },
-    "oblien/openship": {
-      "category": "DevOps, Backend & Auth",
-      "description": "Self-hosted deployment platform",
-      "language": "TypeScript",
-      "url": "https://github.com/oblien/openship"
-    },
-    "openbao/openbao": {
-      "category": "DevOps, Backend & Auth",
-      "description": "OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys.",
-      "language": "Go",
-      "url": "https://github.com/openbao/openbao"
-    },
-    "pocketbase/pocketbase": {
-      "category": "DevOps, Backend & Auth",
-      "description": "Open Source realtime backend in 1 file",
-      "language": "Go",
-      "url": "https://github.com/pocketbase/pocketbase"
-    },
-    "supabase/supabase": {
-      "category": "DevOps, Backend & Auth",
-      "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-      "language": "TypeScript",
-      "url": "https://github.com/supabase/supabase"
-    },
-    "Tracer-Cloud/opensre": {
-      "category": "DevOps, Backend & Auth",
-      "description": "The open-source agent for CI/CD reliability.",
-      "language": "Python",
-      "url": "https://github.com/Tracer-Cloud/opensre"
     },
     "altic-dev/FluidVoice": {
       "category": "LLM Serving & Local Inference",
@@ -2417,6 +2423,42 @@
       "language": "TypeScript",
       "url": "https://github.com/Kong/insomnia"
     },
+    "bradautomates/claude-video": {
+      "category": "AI Video & Media",
+      "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
+      "language": "Python",
+      "url": "https://github.com/bradautomates/claude-video"
+    },
+    "Comfy-Org/ComfyUI": {
+      "category": "AI Video & Media",
+      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "language": "Python",
+      "url": "https://github.com/Comfy-Org/ComfyUI"
+    },
+    "meituan-longcat/LongCat-Video": {
+      "category": "AI Video & Media",
+      "description": "",
+      "language": "Python",
+      "url": "https://github.com/meituan-longcat/LongCat-Video"
+    },
+    "nonggde/Ai-video-production": {
+      "category": "AI Video & Media",
+      "description": "Ai video production model",
+      "language": null,
+      "url": "https://github.com/nonggde/Ai-video-production"
+    },
+    "storytold/artcraft": {
+      "category": "AI Video & Media",
+      "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
+      "language": "Rust",
+      "url": "https://github.com/storytold/artcraft"
+    },
+    "Wan-Video/Wan2.2": {
+      "category": "AI Video & Media",
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "language": "Python",
+      "url": "https://github.com/Wan-Video/Wan2.2"
+    },
     "BerriAI/litellm": {
       "category": "LLM Gateways & Routing",
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
@@ -2452,42 +2494,6 @@
       "description": "Pool every plan you pay for \u2014 Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more \u2014 and use them in any agent: Claude Code, Codex, Claude Desktop\u2026 When one runs out, the next takes over.",
       "language": "Go",
       "url": "https://github.com/yetone/magpie"
-    },
-    "hatchet-dev/hatchet": {
-      "category": "Misc / Standalone",
-      "description": "\ud83e\ude93 An orchestration engine for background tasks, AI agents, and durable workflows",
-      "language": "Go",
-      "url": "https://github.com/hatchet-dev/hatchet"
-    },
-    "is-a-dev/register": {
-      "category": "Misc / Standalone",
-      "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
-      "language": "JavaScript",
-      "url": "https://github.com/is-a-dev/register"
-    },
-    "Thysrael/Horizon": {
-      "category": "Misc / Standalone",
-      "description": "\ud83d\udce1 Your personal AI news radar. Less noise, more signal. | \u7528 AI \u6784\u5efa\u4f60\u4e13\u5c5e\u7684\u65b0\u95fb\u96f7\u8fbe",
-      "language": "Python",
-      "url": "https://github.com/Thysrael/Horizon"
-    },
-    "togg53192-cmd/jailbreaks": {
-      "category": "Misc / Standalone",
-      "description": "LIST OF ALL MY JAILBREAKS",
-      "language": null,
-      "url": "https://github.com/togg53192-cmd/jailbreaks"
-    },
-    "Wan-Video/Wan2.2": {
-      "category": "Misc / Standalone",
-      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
-      "language": "Python",
-      "url": "https://github.com/Wan-Video/Wan2.2"
-    },
-    "xai-org/x-algorithm": {
-      "category": "Misc / Standalone",
-      "description": "Algorithm powering the For You feed on X",
-      "language": "Rust",
-      "url": "https://github.com/xai-org/x-algorithm"
     },
     "nautechsystems/nautilus_trader": {
       "category": "Trading & Finance (AI)",
@@ -2525,35 +2531,71 @@
       "language": "Python",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
     },
-    "bradautomates/claude-video": {
-      "category": "AI Video & Media",
-      "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
-      "language": "Python",
-      "url": "https://github.com/bradautomates/claude-video"
+    "holzschu/ios_system": {
+      "category": "iOS & Mobile Dev",
+      "description": "Drop-in replacement for system() in iOS programs",
+      "language": "C",
+      "url": "https://github.com/holzschu/ios_system"
     },
-    "Comfy-Org/ComfyUI": {
-      "category": "AI Video & Media",
-      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-      "language": "Python",
-      "url": "https://github.com/Comfy-Org/ComfyUI"
+    "Lakr233/vphone-cli": {
+      "category": "iOS & Mobile Dev",
+      "description": "Run a virtual iPhone on an Apple Silicon Mac.",
+      "language": "Swift",
+      "url": "https://github.com/Lakr233/vphone-cli"
     },
-    "meituan-longcat/LongCat-Video": {
-      "category": "AI Video & Media",
-      "description": "",
-      "language": "Python",
-      "url": "https://github.com/meituan-longcat/LongCat-Video"
+    "majd/ipatool": {
+      "category": "iOS & Mobile Dev",
+      "description": "Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps on the App Store, and download .ipa or macOS .pkg app packages.",
+      "language": "Go",
+      "url": "https://github.com/majd/ipatool"
     },
-    "nonggde/Ai-video-production": {
-      "category": "AI Video & Media",
-      "description": "Ai video production model",
+    "nab138/iloader": {
+      "category": "iOS & Mobile Dev",
+      "description": "User friendly sideloader",
+      "language": "TypeScript",
+      "url": "https://github.com/nab138/iloader"
+    },
+    "pookjw/HermesEnabler": {
+      "category": "iOS & Mobile Dev",
+      "description": "Enable Herm\u00e8s Watch Faces on any Apple Watch devices",
+      "language": "Objective-C",
+      "url": "https://github.com/pookjw/HermesEnabler"
+    },
+    "togg53192-cmd/jailbreaks": {
+      "category": "iOS & Mobile Dev",
+      "description": "LIST OF ALL MY JAILBREAKS",
       "language": null,
-      "url": "https://github.com/nonggde/Ai-video-production"
+      "url": "https://github.com/togg53192-cmd/jailbreaks"
     },
-    "storytold/artcraft": {
-      "category": "AI Video & Media",
-      "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
-      "language": "Rust",
-      "url": "https://github.com/storytold/artcraft"
+    "ai-job-search-dev/ai-job-search": {
+      "category": "AI Domain Apps (Jobs / SEO / Intel)",
+      "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
+      "language": "Python",
+      "url": "https://github.com/ai-job-search-dev/ai-job-search"
+    },
+    "bilawalsidhu/gods-eye-view": {
+      "category": "AI Domain Apps (Jobs / SEO / Intel)",
+      "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+      "language": "JavaScript",
+      "url": "https://github.com/bilawalsidhu/gods-eye-view"
+    },
+    "interviewstreet/hiring-agent": {
+      "category": "AI Domain Apps (Jobs / SEO / Intel)",
+      "description": "AI agent to evaluate and score resumes.",
+      "language": "Python",
+      "url": "https://github.com/interviewstreet/hiring-agent"
+    },
+    "koala73/worldmonitor": {
+      "category": "AI Domain Apps (Jobs / SEO / Intel)",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "url": "https://github.com/koala73/worldmonitor"
+    },
+    "Thysrael/Horizon": {
+      "category": "AI Domain Apps (Jobs / SEO / Intel)",
+      "description": "\ud83d\udce1 Your personal AI news radar. Less noise, more signal. | \u7528 AI \u6784\u5efa\u4f60\u4e13\u5c5e\u7684\u65b0\u95fb\u96f7\u8fbe",
+      "language": "Python",
+      "url": "https://github.com/Thysrael/Horizon"
     },
     "D4Vinci/Scrapling": {
       "category": "Browser Automation & Scraping",
@@ -2705,60 +2747,6 @@
       "language": "C",
       "url": "https://github.com/torvalds/linux"
     },
-    "holzschu/ios_system": {
-      "category": "iOS & Mobile Dev",
-      "description": "Drop-in replacement for system() in iOS programs",
-      "language": "C",
-      "url": "https://github.com/holzschu/ios_system"
-    },
-    "Lakr233/vphone-cli": {
-      "category": "iOS & Mobile Dev",
-      "description": "Run a virtual iPhone on an Apple Silicon Mac.",
-      "language": "Swift",
-      "url": "https://github.com/Lakr233/vphone-cli"
-    },
-    "majd/ipatool": {
-      "category": "iOS & Mobile Dev",
-      "description": "Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps on the App Store, and download .ipa or macOS .pkg app packages.",
-      "language": "Go",
-      "url": "https://github.com/majd/ipatool"
-    },
-    "nab138/iloader": {
-      "category": "iOS & Mobile Dev",
-      "description": "User friendly sideloader",
-      "language": "TypeScript",
-      "url": "https://github.com/nab138/iloader"
-    },
-    "pookjw/HermesEnabler": {
-      "category": "iOS & Mobile Dev",
-      "description": "Enable Herm\u00e8s Watch Faces on any Apple Watch devices",
-      "language": "Objective-C",
-      "url": "https://github.com/pookjw/HermesEnabler"
-    },
-    "ai-job-search-dev/ai-job-search": {
-      "category": "AI Domain Apps (Jobs / SEO / Intel)",
-      "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
-      "language": "Python",
-      "url": "https://github.com/ai-job-search-dev/ai-job-search"
-    },
-    "bilawalsidhu/gods-eye-view": {
-      "category": "AI Domain Apps (Jobs / SEO / Intel)",
-      "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
-      "language": "JavaScript",
-      "url": "https://github.com/bilawalsidhu/gods-eye-view"
-    },
-    "interviewstreet/hiring-agent": {
-      "category": "AI Domain Apps (Jobs / SEO / Intel)",
-      "description": "AI agent to evaluate and score resumes.",
-      "language": "Python",
-      "url": "https://github.com/interviewstreet/hiring-agent"
-    },
-    "koala73/worldmonitor": {
-      "category": "AI Domain Apps (Jobs / SEO / Intel)",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "url": "https://github.com/koala73/worldmonitor"
-    },
     "apple/container": {
       "category": "Containers & Virtualization",
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",
@@ -2866,6 +2854,18 @@
       "description": "Mattermost is an open source platform for secure collaboration across the entire software development lifecycle..",
       "language": "TypeScript",
       "url": "https://github.com/mattermost/mattermost"
+    },
+    "is-a-dev/register": {
+      "category": "Misc / Standalone",
+      "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
+      "language": "JavaScript",
+      "url": "https://github.com/is-a-dev/register"
+    },
+    "xai-org/x-algorithm": {
+      "category": "Misc / Standalone",
+      "description": "Algorithm powering the For You feed on X",
+      "language": "Rust",
+      "url": "https://github.com/xai-org/x-algorithm"
     },
     "bitcoin/bitcoin": {
       "category": "Blockchain",
